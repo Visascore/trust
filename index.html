@@ -1,0 +1,1733 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="TrustSpace — Nigeria's most trusted business review platform. Real reviews from real Nigerians.">
+<meta property="og:title" content="TrustSpace — Nigeria's Most Trusted Review Platform">
+<meta property="og:description" content="Find honest reviews on Nigerian businesses. Join 2.4 million Nigerian consumers.">
+<meta property="og:type" content="website">
+<title>TrustSpace — Nigeria's Most Trusted Review Platform</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><polygon points='16,2 20,12 31,12 22,19 25,30 16,23 7,30 10,19 1,12 12,12' fill='%2300b67a'/></svg>">
+<style>
+/* ── RESET & VARS ── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --g:#00b67a;--gd:#009962;--gl:#e8f9f2;--gll:#f0fdf9;
+  --navy:#0d1b2a;--navy2:#162435;
+  --t:#0f172a;--t2:#475569;--t3:#94a3b8;--t4:#cbd5e1;
+  --bg:#fff;--bg2:#f8fafc;--bg3:#f1f5f9;
+  --bdr:#e2e8f0;--bdr2:#cbd5e1;
+  --red:#ef4444;--amber:#f59e0b;--blue:#3b82f6;--purple:#8b5cf6;
+  --r:10px;--rl:14px;--rxl:20px;
+  --shm:0 4px 16px rgba(0,0,0,.08);
+  --shl:0 12px 40px rgba(0,0,0,.12);
+  --shxl:0 24px 60px rgba(0,0,0,.16);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--t);overflow-x:hidden;line-height:1.6;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font-family:'Inter',sans-serif}
+img{max-width:100%}
+.hide{display:none!important}
+.page{display:none;min-height:100vh}
+.page.active{display:block}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.section{padding:56px 0}
+.sec-title{font-size:26px;font-weight:800;letter-spacing:-.5px;margin-bottom:6px}
+.sec-sub{font-size:14px;color:var(--t3);margin-bottom:26px}
+
+/* ── PENTAGON STAR ── */
+.ts-star{display:inline-block;width:1em;height:1em;background:var(--g);clip-path:polygon(50% 0%,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);flex-shrink:0;transition:background .15s}
+.ts-star.e{background:var(--bdr2)}
+.star-row{display:inline-flex;align-items:center;gap:3px}
+.logo-star{width:20px;height:20px;background:var(--g);flex-shrink:0;clip-path:polygon(50% 0%,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+
+/* ── BUTTONS ── */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 18px;border-radius:9px;font-size:14px;font-weight:600;cursor:pointer;border:none;transition:all .2s;font-family:'Inter',sans-serif}
+.btn:active{transform:scale(.97)!important}
+.btn-primary{background:var(--g);color:#fff}
+.btn-primary:hover{background:var(--gd);box-shadow:0 4px 14px rgba(0,182,122,.3);transform:translateY(-1px)}
+.btn-ghost{background:none;color:var(--t2);border:1.5px solid var(--bdr2)}
+.btn-ghost:hover{background:var(--bg2);color:var(--t)}
+.btn-dark{background:var(--navy);color:#fff}
+.btn-dark:hover{background:var(--navy2)}
+.btn-outline{background:none;color:var(--g);border:1.5px solid var(--g)}
+.btn-outline:hover{background:var(--gl)}
+.btn-danger{background:var(--red);color:#fff}
+.btn-sm{padding:6px 14px;font-size:13px;border-radius:7px}
+.btn-lg{padding:14px 30px;font-size:16px;font-weight:700}
+
+/* ── NAVBAR ── */
+.nav{position:sticky;top:0;z-index:200;background:#fff;border-bottom:1px solid var(--bdr);height:62px;display:flex;align-items:center;padding:0 20px;gap:14px}
+.nav-logo{font-size:21px;font-weight:900;color:var(--navy);display:flex;align-items:center;gap:5px;cursor:pointer;flex-shrink:0;letter-spacing:-.5px;border:none;background:none}
+.nav-logo span{color:var(--g)}
+.nav-srch{flex:1;max-width:400px;display:flex;border:1.5px solid var(--bdr2);border-radius:9px;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.nav-srch:focus-within{border-color:var(--g);box-shadow:0 0 0 3px rgba(0,182,122,.1)}
+.nav-srch input{flex:1;padding:8px 14px;border:none;outline:none;font-size:14px;color:var(--t)}
+.nav-srch input::placeholder{color:var(--t3)}
+.nav-srch button{background:var(--g);border:none;color:#fff;padding:0 14px;font-size:13px;font-weight:600;cursor:pointer;transition:background .2s}
+.nav-srch button:hover{background:var(--gd)}
+.nav-right{display:flex;align-items:center;gap:6px;margin-left:auto;flex-shrink:0}
+.nav-links{display:flex;align-items:center;gap:2px}
+.nav-link{padding:7px 12px;border-radius:8px;font-size:13px;font-weight:500;color:var(--t2);cursor:pointer;border:none;background:none;transition:all .18s;white-space:nowrap}
+.nav-link:hover{background:var(--bg2);color:var(--t)}
+.av-wrap{position:relative}
+.av{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#fff;cursor:pointer;border:2px solid transparent;transition:border-color .2s}
+.av:hover{border-color:var(--gd)}
+.dd{position:absolute;top:calc(100%+10px);right:0;background:#fff;border:1px solid var(--bdr);border-radius:16px;box-shadow:var(--shxl);min-width:210px;padding:8px;z-index:400;display:none}
+.dd.open{display:block}
+.dd-head{padding:10px 12px 8px}
+.dd-name{font-size:14px;font-weight:700}
+.dd-email{font-size:12px;color:var(--t3);margin-top:2px}
+.dd-div{height:1px;background:var(--bdr);margin:7px 0}
+.dd-item{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:8px;font-size:14px;color:var(--t);cursor:pointer;transition:background .14s}
+.dd-item:hover{background:var(--bg2)}
+.dd-item.red{color:var(--red)}
+
+/* ── MODALS ── */
+.overlay{position:fixed;inset:0;background:rgba(13,27,42,.55);z-index:500;display:flex;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .24s}
+.overlay.open{opacity:1;pointer-events:all}
+.modal{background:#fff;border-radius:22px;width:100%;max-width:480px;padding:36px;position:relative;max-height:94vh;overflow-y:auto;transform:scale(.96) translateY(8px);transition:transform .24s;box-shadow:var(--shxl)}
+.modal.wide{max-width:640px}
+.overlay.open .modal{transform:scale(1) translateY(0)}
+.modal-x{position:absolute;top:14px;right:14px;width:32px;height:32px;border-radius:50%;border:none;background:var(--bg2);cursor:pointer;font-size:15px;display:flex;align-items:center;justify-content:center;color:var(--t2);transition:background .18s}
+.modal-x:hover{background:var(--bdr)}
+.modal-brand{display:flex;align-items:center;gap:6px;margin-bottom:20px}
+.mbstar{width:20px;height:20px;background:var(--g);flex-shrink:0;clip-path:polygon(50% 0%,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+.mb-name{font-size:19px;font-weight:900;color:var(--navy);letter-spacing:-.5px}
+.mb-name span{color:var(--g)}
+.modal-title{font-size:24px;font-weight:800;letter-spacing:-.5px;margin-bottom:5px}
+.modal-sub{font-size:14px;color:var(--t2);margin-bottom:22px}
+
+/* ── FORMS ── */
+.fg{margin-bottom:16px}
+.fl{display:block;font-size:13px;font-weight:600;margin-bottom:6px;color:var(--t)}
+.fl .req{color:var(--g)}
+.fi,.fta,.fse{width:100%;border:1.5px solid var(--bdr);border-radius:9px;padding:11px 14px;font-size:14px;color:var(--t);background:#fff;outline:none;transition:border-color .2s,box-shadow .2s;font-family:'Inter',sans-serif}
+.fi:focus,.fta:focus,.fse:focus{border-color:var(--g);box-shadow:0 0 0 3px rgba(0,182,122,.1)}
+.fi::placeholder,.fta::placeholder{color:var(--t3)}
+.fta{resize:vertical;min-height:110px;line-height:1.65}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fe{font-size:12px;color:var(--red);margin-top:4px;display:none;font-weight:500}
+.fe.show{display:block}
+.pw-wrap{position:relative}
+.pw-eye{position:absolute;right:13px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;color:var(--t3);font-size:15px;padding:2px}
+.str-bar{height:4px;border-radius:2px;background:var(--bdr);margin-top:6px;overflow:hidden}
+.str-fill{height:100%;border-radius:2px;transition:width .3s,background .3s;width:0}
+.str-lbl{font-size:11px;margin-top:4px;color:var(--t3);font-weight:500}
+.social-btn{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;padding:11px;border:1.5px solid var(--bdr);border-radius:9px;font-size:14px;font-weight:500;cursor:pointer;background:#fff;color:var(--t);transition:all .18s;margin-bottom:10px}
+.social-btn:hover{background:var(--bg2)}
+.auth-div{display:flex;align-items:center;gap:12px;margin:16px 0}
+.auth-div span{font-size:13px;color:var(--t3);white-space:nowrap}
+.auth-div::before,.auth-div::after{content:'';flex:1;height:1px;background:var(--bdr)}
+.auth-sw{text-align:center;margin-top:18px;font-size:14px;color:var(--t2)}
+.auth-sw a{color:var(--g);cursor:pointer;font-weight:600}
+.auth-sw a:hover{text-decoration:underline}
+.info-box{background:var(--gl);border-left:4px solid var(--g);border-radius:0 9px 9px 0;padding:13px 16px;font-size:14px;color:var(--gd);margin-bottom:18px;font-weight:500}
+.warn-box{background:#fef9c3;border-left:4px solid var(--amber);border-radius:0 9px 9px 0;padding:13px 16px;font-size:14px;color:#92400e;margin-bottom:18px;font-weight:500}
+
+/* ── TOAST ── */
+.toast{position:fixed;bottom:26px;right:26px;background:var(--navy);color:#fff;padding:13px 20px;border-radius:13px;font-size:14px;font-weight:500;box-shadow:var(--shxl);z-index:999;transform:translateY(80px);opacity:0;transition:all .38s cubic-bezier(.34,1.56,.64,1);display:flex;align-items:center;gap:9px;max-width:340px}
+.toast.show{transform:translateY(0);opacity:1}
+
+/* ── HERO ── */
+.hero{background:#fff;position:relative;overflow:hidden;border-bottom:1px solid var(--bdr)}
+.hero-bg{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.hero-orb{position:absolute;border-radius:50%}
+.hero-orb-1{width:700px;height:700px;background:radial-gradient(circle,rgba(0,182,122,.07) 0%,transparent 70%);top:-200px;left:-150px}
+.hero-orb-2{width:500px;height:500px;background:radial-gradient(circle,rgba(0,182,122,.05) 0%,transparent 70%);bottom:-200px;right:-100px}
+.hero-content{position:relative;z-index:1;padding:84px 24px 72px;max-width:1140px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.hero-pill{display:inline-flex;align-items:center;gap:7px;background:var(--gl);color:var(--gd);font-size:12px;font-weight:700;padding:5px 13px;border-radius:30px;margin-bottom:22px;border:1px solid rgba(0,182,122,.25)}
+.pdot{width:7px;height:7px;border-radius:50%;background:var(--g);animation:pdot 2s infinite;flex-shrink:0}
+@keyframes pdot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
+.hero h1{font-size:52px;font-weight:900;color:var(--navy);line-height:1.05;letter-spacing:-2px;margin-bottom:20px}
+.hero h1 .g{color:var(--g)}
+.hero-sub{font-size:17px;color:var(--t2);line-height:1.68;margin-bottom:32px;max-width:480px}
+.hero-srch{display:flex;border:2px solid var(--bdr2);border-radius:13px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,.07);transition:border-color .2s,box-shadow .2s;background:#fff;max-width:520px}
+.hero-srch:focus-within{border-color:var(--g);box-shadow:0 4px 24px rgba(0,182,122,.14)}
+.hero-srch input{flex:1;padding:16px 18px;border:none;outline:none;font-size:15px;color:var(--t)}
+.hero-srch input::placeholder{color:var(--t3)}
+.hero-srch button{background:var(--g);border:none;color:#fff;padding:0 28px;font-size:15px;font-weight:700;cursor:pointer;transition:background .2s;white-space:nowrap}
+.hero-srch button:hover{background:var(--gd)}
+.hero-trending{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:18px}
+.t-lbl{font-size:13px;color:var(--t3);font-weight:500}
+.chip{display:inline-flex;align-items:center;background:var(--bg2);color:var(--t2);font-size:12px;font-weight:500;padding:5px 12px;border-radius:30px;cursor:pointer;border:1px solid var(--bdr);transition:all .18s}
+.chip:hover{background:var(--gl);border-color:var(--g);color:var(--gd)}
+.hero-stats{display:flex;gap:28px;margin-top:32px;flex-wrap:wrap}
+.hstat .n{font-size:26px;font-weight:900;color:var(--navy);letter-spacing:-1px}
+.hstat .l{font-size:12px;color:var(--t3);font-weight:500;margin-top:2px}
+.hero-right{position:relative}
+.trust-card{background:#fff;border:1px solid var(--bdr);border-radius:16px;padding:22px;box-shadow:var(--shl);position:relative}
+.live-badge{display:inline-flex;align-items:center;gap:5px;background:#fee2e2;color:var(--red);font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;position:absolute;top:14px;right:14px}
+.live-dot{width:6px;height:6px;border-radius:50%;background:var(--red);animation:pdot 1.2s infinite}
+.trust-biz-row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--bdr)}
+.trust-biz-row:last-child{border-bottom:none;padding-bottom:0}
+.trust-biz-logo{width:38px;height:38px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:#fff;flex-shrink:0}
+.trust-biz-name{font-size:13px;font-weight:700}
+.trust-biz-cat{font-size:11px;color:var(--t3)}
+.trust-biz-score{font-size:13px;font-weight:700;color:var(--g)}
+.float-card{position:absolute;background:#fff;border:1px solid var(--bdr);border-radius:12px;padding:10px 14px;box-shadow:var(--shl);font-size:13px;font-weight:600;display:flex;align-items:center;gap:8px}
+.float-1{bottom:-18px;left:-18px}
+.float-2{top:-14px;right:-14px}
+
+/* ── CATEGORIES ── */
+.cats-bar{background:var(--bg2);border-bottom:1px solid var(--bdr);padding:26px 24px}
+.cats-inner{max-width:1140px;margin:0 auto}
+.cats-lbl{font-size:11px;font-weight:700;color:var(--t3);text-transform:uppercase;letter-spacing:1px;margin-bottom:13px}
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(126px,1fr));gap:8px}
+.cat-card{background:#fff;border:1px solid var(--bdr);border-radius:var(--r);padding:14px 10px;text-align:center;cursor:pointer;transition:all .18s}
+.cat-card:hover{border-color:var(--g);box-shadow:0 4px 14px rgba(0,182,122,.12);transform:translateY(-2px)}
+.cat-icon{font-size:22px;margin-bottom:5px}
+.cat-name{font-size:12px;font-weight:600;color:var(--t);line-height:1.3}
+.cat-count{font-size:11px;color:var(--t3);margin-top:2px}
+
+/* ── BIZ CARDS ── */
+.biz-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.biz-card{background:#fff;border:1px solid var(--bdr);border-radius:var(--rl);padding:20px;cursor:pointer;transition:all .2s;position:relative;overflow:hidden}
+.biz-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--g),#00e5a0);transform:scaleX(0);transform-origin:left;transition:transform .22s}
+.biz-card:hover{box-shadow:var(--shm);transform:translateY(-3px);border-color:var(--bdr2)}
+.biz-card:hover::after{transform:scaleX(1)}
+.biz-head{display:flex;align-items:flex-start;gap:13px;margin-bottom:12px}
+.biz-logo{width:50px;height:50px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#fff}
+.biz-name{font-size:16px;font-weight:700;letter-spacing:-.3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.biz-cat{font-size:12px;color:var(--t3);margin-bottom:5px}
+.biz-desc{font-size:13px;color:var(--t2);line-height:1.55;margin-bottom:12px}
+.biz-tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:11px}
+.tag{font-size:11px;background:var(--bg3);color:var(--t2);padding:3px 9px;border-radius:20px;border:1px solid var(--bdr);font-weight:500}
+.v-badge{position:absolute;top:12px;right:12px;background:var(--gl);color:var(--gd);font-size:10px;font-weight:700;padding:3px 9px;border-radius:20px;border:1px solid rgba(0,182,122,.25)}
+.r-row{display:flex;align-items:center;gap:5px}
+.r-num{font-size:14px;font-weight:700}
+.r-ct{font-size:12px;color:var(--t3)}
+.trust-strip{display:flex;align-items:center;gap:8px}
+.t-bg{flex:1;height:5px;background:var(--bdr);border-radius:3px;overflow:hidden}
+.t-fg{height:100%;background:linear-gradient(90deg,var(--g),#00e5a0);border-radius:3px}
+.t-lbl-b{font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap}
+.tl-excellent{background:#dcfce7;color:#15803d}.tl-great{background:#d1fae5;color:#065f46}
+.tl-good{background:#fef9c3;color:#854d0e}.tl-average{background:#fee2e2;color:#991b1b}
+.tl-poor{background:#fef2f2;color:#dc2626}
+
+/* ── REVIEW CARDS ── */
+.rev-list{display:flex;flex-direction:column;gap:14px}
+.rev-card{background:#fff;border:1px solid var(--bdr);border-radius:var(--rl);padding:20px;transition:box-shadow .18s}
+.rev-card:hover{box-shadow:var(--shm)}
+.rev-top{display:flex;align-items:flex-start;gap:12px;margin-bottom:11px}
+.rev-av{width:40px;height:40px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#fff}
+.rev-name{font-weight:700;font-size:14px}
+.rev-meta{font-size:12px;color:var(--t3);margin-top:2px}
+.rev-title{font-weight:700;font-size:15px;margin-bottom:5px;margin-top:8px}
+.rev-body{font-size:14px;color:var(--t2);line-height:1.68}
+.rev-footer{display:flex;align-items:center;justify-content:space-between;margin-top:13px;padding-top:12px;border-top:1px solid var(--bdr);flex-wrap:wrap;gap:8px}
+.helpful-btn{background:none;border:1.5px solid var(--bdr);border-radius:8px;padding:5px 13px;font-size:13px;font-weight:500;cursor:pointer;transition:all .18s;color:var(--t2);font-family:'Inter',sans-serif}
+.helpful-btn:hover{border-color:var(--g);color:var(--g)}
+.v-tag{font-size:11px;color:var(--gd);font-weight:700;background:var(--gl);padding:3px 9px;border-radius:20px}
+.rev-media{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rev-thumb{width:68px;height:68px;border-radius:8px;object-fit:cover;border:1px solid var(--bdr);cursor:pointer}
+.biz-reply{margin-top:13px;padding:13px 14px;background:var(--bg2);border-radius:10px;border-left:3px solid var(--g);font-size:13px;color:var(--t2);line-height:1.6}
+.biz-reply-hd{font-size:12px;font-weight:700;color:var(--gd);margin-bottom:5px}
+
+/* ── FILTER BAR ── */
+.fbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
+.fb{background:#fff;border:1.5px solid var(--bdr);border-radius:30px;padding:6px 17px;font-size:13px;font-weight:500;cursor:pointer;transition:all .18s;color:var(--t2);font-family:'Inter',sans-serif}
+.fb:hover{border-color:var(--g);color:var(--gd);background:var(--gl)}
+.fb.active{border-color:var(--g);background:var(--g);color:#fff}
+.fsort{border:1.5px solid var(--bdr);border-radius:30px;padding:6px 14px;font-size:13px;color:var(--t2);background:#fff;cursor:pointer;outline:none;margin-left:auto;font-family:'Inter',sans-serif}
+
+/* ── CTA ── */
+.cta{background:var(--navy);padding:64px 24px;text-align:center;position:relative;overflow:hidden}
+.cta::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 50% 50%,rgba(0,182,122,.14) 0%,transparent 70%);pointer-events:none}
+.cta h2{font-size:32px;font-weight:900;color:#fff;margin-bottom:12px;position:relative;letter-spacing:-1px}
+.cta p{color:rgba(255,255,255,.65);font-size:17px;margin-bottom:26px;position:relative}
+
+/* ── PUBLIC PROFILE ── */
+.prof-hero{background:var(--navy)}
+.prof-inner{max-width:1140px;margin:0 auto;padding:28px 24px 0}
+.back-btn{display:inline-flex;align-items:center;gap:6px;color:rgba(255,255,255,.6);font-size:14px;font-weight:500;cursor:pointer;margin-bottom:20px;background:none;border:none;transition:color .18s;font-family:'Inter',sans-serif}
+.back-btn:hover{color:#fff}
+.prof-top{display:flex;align-items:flex-start;gap:18px;padding-bottom:26px;flex-wrap:wrap}
+.prof-logo{width:76px;height:76px;border-radius:16px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;color:#fff;box-shadow:0 4px 20px rgba(0,0,0,.25)}
+.prof-name{font-size:29px;font-weight:900;color:#fff;margin-bottom:4px;letter-spacing:-1px}
+.prof-meta{font-size:13px;color:rgba(255,255,255,.5);margin-bottom:12px}
+.prof-actions{display:flex;gap:10px;flex-wrap:wrap}
+.prof-score{background:#fff;border-radius:14px 14px 0 0;padding:26px;display:flex;gap:34px;align-items:flex-start;flex-wrap:wrap}
+.score-big .big-n{font-size:54px;font-weight:900;color:var(--navy);line-height:1;letter-spacing:-2px}
+.score-big .big-badge{display:inline-block;background:var(--g);color:#fff;font-size:13px;font-weight:700;padding:4px 13px;border-radius:20px;margin:8px 0 6px}
+.score-big .big-ct{font-size:13px;color:var(--t3)}
+.score-bd{flex:1;min-width:200px}
+.bd-row{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.bd-lbl{font-size:13px;color:var(--t2);width:26px;text-align:right;flex-shrink:0;font-weight:500}
+.bd-bar{flex:1;height:8px;background:var(--bdr);border-radius:4px;overflow:hidden}
+.bd-fill{height:100%;background:linear-gradient(90deg,var(--g),#00e5a0);border-radius:4px}
+.bd-pct{font-size:12px;color:var(--t3);width:38px;text-align:right;flex-shrink:0;font-weight:500}
+.info-cards{display:flex;flex-direction:column;gap:10px;min-width:170px}
+.ic{background:var(--bg2);border-radius:10px;padding:12px 14px}
+.ic-l{font-size:11px;color:var(--t3);text-transform:uppercase;letter-spacing:.6px;margin-bottom:3px;font-weight:600}
+.ic-v{font-weight:700;font-size:14px}
+.prof-tabs{background:#fff;border-bottom:1px solid var(--bdr)}
+.prof-tabs-inner{max-width:1140px;margin:0 auto;padding:0 24px;display:flex}
+.ptab{padding:14px 20px;font-size:14px;font-weight:600;cursor:pointer;border-bottom:3px solid transparent;color:var(--t3);transition:all .18s}
+.ptab:hover{color:var(--t)}
+.ptab.active{color:var(--g);border-bottom-color:var(--g)}
+.prof-content{max-width:1020px;margin:0 auto;padding:28px 24px}
+.tab-panel{display:none}
+.tab-panel.active{display:block}
+
+/* ── CLAIM VERIFICATION ── */
+.claim-step{display:none}
+.claim-step.active{display:block}
+.claim-progress{display:flex;align-items:center;margin-bottom:26px}
+.cp-step{display:flex;align-items:center;gap:8px;flex:1}
+.cp-circle{width:28px;height:28px;border-radius:50%;border:2px solid var(--bdr2);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--t3);flex-shrink:0;transition:all .3s}
+.cp-circle.done{background:var(--g);border-color:var(--g);color:#fff}
+.cp-circle.active{border-color:var(--g);color:var(--g)}
+.cp-label{font-size:12px;font-weight:600;color:var(--t3)}
+.cp-label.active{color:var(--t)}
+.cp-line{flex:1;height:2px;background:var(--bdr);margin:0 6px;transition:background .3s;max-width:40px}
+.cp-line.done{background:var(--g)}
+.upload-id-box{border:2.5px dashed var(--bdr2);border-radius:13px;padding:34px;text-align:center;cursor:pointer;transition:all .2s;background:#fff;position:relative}
+.upload-id-box:hover,.upload-id-box.drag-over{border-color:var(--g);background:var(--gll)}
+.upload-id-box input[type=file]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+.id-preview{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.id-pi{width:100px;height:70px;border-radius:8px;border:1px solid var(--bdr);overflow:hidden;position:relative}
+.id-pi img{width:100%;height:100%;object-fit:cover}
+.id-pi .del{position:absolute;top:4px;right:4px;width:20px;height:20px;background:rgba(0,0,0,.6);border-radius:50%;border:none;color:#fff;font-size:11px;cursor:pointer;display:flex;align-items:center;justify-content:center;font-family:'Inter',sans-serif}
+
+/* ── WRITE REVIEW (5-STEP) ── */
+.wr-page{min-height:100vh;background:var(--bg2)}
+.wr-topbar{background:#fff;border-bottom:1px solid var(--bdr);padding:14px 24px;display:flex;align-items:center;gap:20px;position:sticky;top:62px;z-index:10}
+.wr-back{background:none;border:none;cursor:pointer;color:var(--t2);font-size:14px;font-weight:600;display:flex;align-items:center;gap:5px;font-family:'Inter',sans-serif;flex-shrink:0}
+.wr-back:hover{color:var(--t)}
+.wr-prog-wrap{flex:1;display:flex;flex-direction:column;gap:4px}
+.wr-prog-lbl{font-size:12px;font-weight:600;color:var(--t3)}
+.wr-prog-track{height:5px;background:var(--bdr);border-radius:3px;overflow:hidden}
+.wr-prog-bar{height:100%;background:linear-gradient(90deg,var(--g),#00e5a0);border-radius:3px;transition:width .42s ease}
+.wr-outer{overflow:hidden}
+.wr-slider{display:flex;transition:transform .44s cubic-bezier(.4,0,.2,1)}
+.wr-slide{min-width:100%;padding:36px 0}
+.wr-inner{max-width:660px;margin:0 auto;padding:0 24px}
+.wr-title{font-size:26px;font-weight:800;letter-spacing:-.5px;margin-bottom:6px}
+.wr-sub{font-size:15px;color:var(--t2);margin-bottom:26px}
+.biz-result{display:flex;align-items:center;gap:12px;padding:13px 15px;border:1.5px solid var(--bdr);border-radius:12px;cursor:pointer;transition:all .18s;margin-bottom:8px;background:#fff}
+.biz-result:hover{border-color:var(--g);background:var(--gll)}
+.biz-result.sel{border-color:var(--g);background:var(--gl)}
+.biz-result-logo{width:42px;height:42px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#fff;flex-shrink:0}
+.biz-result-name{font-size:15px;font-weight:700}
+.biz-result-cat{font-size:13px;color:var(--t3)}
+.biz-result-check{width:22px;height:22px;border-radius:50%;background:var(--g);display:none;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:700;flex-shrink:0}
+.biz-result.sel .biz-result-check{display:flex}
+.star-picker-row{display:flex;align-items:center;gap:8px;margin-top:6px}
+.spick{font-size:40px;width:52px;height:52px;cursor:pointer;border:none;background:none;padding:0;display:flex;align-items:center;justify-content:center;border-radius:10px;transition:background .14s,transform .12s}
+.spick:hover{background:var(--gl);transform:scale(1.1)}
+.spick .ts-star{font-size:36px;pointer-events:none}
+.rating-labels{display:flex;justify-content:space-between;margin-top:9px}
+.rating-labels span{font-size:12px;color:var(--t3);font-weight:500}
+.rating-fb{margin-top:16px;padding:13px 17px;border-radius:12px;font-size:15px;font-weight:600;text-align:center;opacity:0;transform:translateY(5px);transition:all .3s}
+.rating-fb.show{opacity:1;transform:translateY(0)}
+.rating-fb.r1,.rating-fb.r2{background:#fee2e2;color:#991b1b}
+.rating-fb.r3{background:#fef9c3;color:#854d0e}
+.rating-fb.r4{background:var(--gl);color:var(--gd)}
+.rating-fb.r5{background:linear-gradient(135deg,#dcfce7,#d1fae5);color:#15803d}
+.char-ct{font-size:12px;color:var(--t3);text-align:right;margin-top:4px;font-weight:500}
+.char-ct.ok{color:var(--g)}
+.upload-zone{border:2.5px dashed var(--bdr2);border-radius:13px;padding:36px;text-align:center;cursor:pointer;transition:all .2s;background:#fff;position:relative}
+.upload-zone:hover,.upload-zone.drag-over{border-color:var(--g);background:var(--gll)}
+.upload-zone input[type=file]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+.upload-choose{display:inline-flex;align-items:center;gap:7px;padding:9px 18px;background:var(--g);color:#fff;border-radius:9px;font-size:14px;font-weight:600;pointer-events:none;font-family:'Inter',sans-serif}
+.upload-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:10px;margin-top:14px}
+.upload-item{border-radius:10px;overflow:hidden;position:relative;aspect-ratio:1;background:var(--bg3);border:1px solid var(--bdr)}
+.upload-item img,.upload-item video{width:100%;height:100%;object-fit:cover;display:block}
+.upload-item .del{position:absolute;top:5px;right:5px;width:20px;height:20px;background:rgba(0,0,0,.6);border-radius:50%;border:none;color:#fff;font-size:11px;cursor:pointer;display:flex;align-items:center;justify-content:center;font-family:'Inter',sans-serif}
+.upload-item .del:hover{background:var(--red)}
+.upload-item .type-pill{position:absolute;bottom:4px;left:4px;background:rgba(0,0,0,.6);color:#fff;font-size:10px;font-weight:700;padding:2px 6px;border-radius:20px}
+.confirm-card{background:#fff;border:1.5px solid var(--bdr);border-radius:13px;padding:20px;margin-bottom:12px}
+.confirm-lbl{font-size:11px;font-weight:700;color:var(--t3);text-transform:uppercase;letter-spacing:.8px;margin-bottom:7px}
+.terms-row{display:flex;align-items:flex-start;gap:10px;font-size:14px;color:var(--t2);cursor:pointer;line-height:1.55;margin:18px 0}
+.terms-row input{margin-top:3px;accent-color:var(--g);width:16px;height:16px;flex-shrink:0}
+.terms-row a{color:var(--g);font-weight:600}
+.wr-nav{display:flex;gap:12px;margin-top:26px}
+.wr-next{flex:1;padding:14px;font-size:15px;font-weight:700;border-radius:12px;background:var(--g);color:#fff;border:none;cursor:pointer;transition:all .2s;font-family:'Inter',sans-serif}
+.wr-next:hover{background:var(--gd);transform:translateY(-1px)}
+.wr-next:disabled{background:var(--bdr2);cursor:not-allowed;transform:none;color:var(--t3)}
+.wr-prev{padding:14px 18px;font-size:14px;font-weight:600;border-radius:12px;background:none;border:1.5px solid var(--bdr);color:var(--t2);cursor:pointer;transition:all .18s;font-family:'Inter',sans-serif}
+.wr-prev:hover{background:var(--bg2);color:var(--t)}
+.step-dots{display:flex;gap:7px;justify-content:center;margin-top:18px}
+.step-dot{width:8px;height:8px;border-radius:50%;background:var(--bdr2);transition:all .3s}
+.step-dot.active{background:var(--g);width:24px;border-radius:4px}
+.step-dot.done{background:var(--g)}
+
+/* ── BUSINESS DASHBOARD ── */
+.dash-wrap{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 62px)}
+.sidebar{background:var(--navy);position:sticky;top:62px;height:calc(100vh - 62px);overflow-y:auto}
+.sb-logo{padding:18px 20px 16px;font-size:18px;font-weight:900;color:#fff;letter-spacing:-.5px;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:8px}
+.sb-logo span{color:var(--g)}
+.sb-sec{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:rgba(255,255,255,.3);padding:12px 20px 4px}
+.sb-item{display:flex;align-items:center;gap:10px;padding:10px 20px;color:rgba(255,255,255,.6);cursor:pointer;font-size:14px;font-weight:500;transition:all .18s;border:none;background:none;width:100%;text-align:left;font-family:'Inter',sans-serif}
+.sb-item:hover{background:rgba(255,255,255,.07);color:#fff}
+.sb-item.active{background:rgba(0,182,122,.15);color:#00e5a0;border-right:3px solid var(--g)}
+.sb-icon{font-size:17px;width:22px;text-align:center}
+.sb-div{height:1px;background:rgba(255,255,255,.08);margin:10px 16px}
+.notif-badge{background:var(--red);color:#fff;font-size:10px;font-weight:700;min-width:17px;height:17px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;padding:0 4px;margin-left:auto}
+.dash-main{padding:28px;background:var(--bg2);overflow-y:auto}
+.dash-head{margin-bottom:24px;display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.dash-title{font-size:22px;font-weight:800;letter-spacing:-.5px}
+.dash-sub{font-size:14px;color:var(--t3);margin-top:3px}
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:13px;margin-bottom:22px}
+.stat-card{background:#fff;border:1px solid var(--bdr);border-radius:var(--rl);padding:18px;position:relative;overflow:hidden}
+.stat-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px}
+.stat-card.green::before{background:var(--g)}.stat-card.blue::before{background:var(--blue)}
+.stat-card.amber::before{background:var(--amber)}.stat-card.purple::before{background:var(--purple)}
+.stat-lbl{font-size:11px;color:var(--t3);text-transform:uppercase;letter-spacing:.6px;margin-bottom:5px;font-weight:600}
+.stat-val{font-size:26px;font-weight:800;letter-spacing:-.5px;margin-bottom:3px}
+.stat-chg{font-size:12px;font-weight:600}
+.up{color:#16a34a}.dn{color:var(--red)}
+.chart-wrap{background:#fff;border:1px solid var(--bdr);border-radius:var(--rl);padding:22px;margin-bottom:16px}
+.chart-title{font-size:15px;font-weight:700;margin-bottom:16px;display:flex;align-items:center;justify-content:space-between}
+.mini-chart{display:flex;align-items:flex-end;gap:6px;height:80px}
+.mc-bar{flex:1;border-radius:4px 4px 0 0;background:linear-gradient(180deg,var(--g),#00e5a0);min-width:10px;cursor:pointer;position:relative;transition:opacity .2s}
+.mc-bar:hover{opacity:.8}
+.mc-bar::after{content:attr(data-tip);position:absolute;bottom:calc(100%+6px);left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;font-size:11px;font-weight:600;padding:3px 8px;border-radius:6px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}
+.mc-bar:hover::after{opacity:1}
+.mc-labels{display:flex;gap:6px;margin-top:6px}
+.mc-label{flex:1;font-size:10px;color:var(--t3);text-align:center;font-weight:500;min-width:10px}
+.dash-grid{display:grid;grid-template-columns:1fr 320px;gap:16px}
+.dash-card{background:#fff;border:1px solid var(--bdr);border-radius:var(--rl);padding:20px}
+.dash-card-title{font-size:15px;font-weight:700;margin-bottom:14px;display:flex;align-items:center;justify-content:space-between}
+.mini-rev{padding:12px 0;border-bottom:1px solid var(--bdr)}
+.mini-rev:last-child{border-bottom:none}
+.mini-rev-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:3px}
+.mini-auth{font-size:13px;font-weight:700}
+.mini-date{font-size:12px;color:var(--t3)}
+.mini-title{font-size:13px;color:var(--t2)}
+.resp-btn{background:none;border:1.5px solid var(--g);color:var(--gd);border-radius:8px;padding:5px 13px;font-size:13px;font-weight:600;cursor:pointer;margin-top:6px;transition:all .18s;font-family:'Inter',sans-serif}
+.resp-btn:hover{background:var(--gl)}
+.dash-panel{display:none}
+.dash-panel.active{display:block}
+.ai-card{background:linear-gradient(135deg,var(--navy) 0%,#1a2d42 100%);border-radius:var(--rl);padding:24px;color:#fff;position:relative;overflow:hidden;margin-bottom:16px}
+.ai-card::before{content:'';position:absolute;top:-40px;right:-40px;width:200px;height:200px;background:radial-gradient(circle,rgba(0,182,122,.2) 0%,transparent 70%);border-radius:50%}
+.ai-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(0,182,122,.2);border:1px solid rgba(0,182,122,.3);color:#00e5a0;font-size:11px;font-weight:700;padding:4px 10px;border-radius:20px;margin-bottom:12px}
+.ai-pulse{width:7px;height:7px;border-radius:50%;background:#00e5a0;animation:pdot 1.5s infinite;flex-shrink:0}
+.ai-title{font-size:18px;font-weight:800;margin-bottom:8px}
+.ai-content{font-size:14px;color:rgba(255,255,255,.75);line-height:1.7;margin-bottom:16px}
+.ai-insights{display:flex;flex-direction:column;gap:10px}
+.ai-insight{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:13px 15px}
+.ai-insight-icon{font-size:18px;margin-bottom:4px}
+.ai-insight-title{font-size:13px;font-weight:700;color:#00e5a0;margin-bottom:4px}
+.ai-insight-text{font-size:13px;color:rgba(255,255,255,.7);line-height:1.6}
+.competitor-row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--bdr)}
+.competitor-row:last-child{border-bottom:none}
+.comp-rank{width:24px;height:24px;border-radius:50%;background:var(--bg3);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--t2);flex-shrink:0}
+.comp-rank.first{background:var(--g);color:#fff}
+.comp-name{flex:1;font-size:14px;font-weight:600}
+.comp-score{font-size:13px;font-weight:700;color:var(--g)}
+.comp-diff{font-size:12px;padding:2px 8px;border-radius:20px;font-weight:600}
+.comp-diff.better{background:#dcfce7;color:#15803d}.comp-diff.worse{background:#fee2e2;color:#dc2626}
+.reply-box{background:var(--bg2);border-radius:10px;padding:14px;margin-top:12px;display:none}
+.reply-box.open{display:block}
+.reply-box textarea{width:100%;border:1.5px solid var(--bdr);border-radius:8px;padding:10px 13px;font-size:14px;color:var(--t);background:#fff;outline:none;resize:vertical;min-height:80px;font-family:'Inter',sans-serif;transition:border-color .2s}
+.reply-box textarea:focus{border-color:var(--g)}
+
+/* ── USER PROFILE ── */
+.user-page{max-width:920px;margin:0 auto;padding:36px 24px}
+.user-cover{height:140px;background:linear-gradient(135deg,var(--navy) 0%,#1a3a2a 100%);border-radius:16px;position:relative;margin-bottom:60px;overflow:hidden}
+.user-cover::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 80% at 60% 50%,rgba(0,182,122,.2) 0%,transparent 70%)}
+.user-av-wrap{position:absolute;bottom:-40px;left:28px}
+.user-av{width:80px;height:80px;border-radius:50%;border:4px solid #fff;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:800;color:#fff}
+.user-info-bar{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+.user-name{font-size:26px;font-weight:800;letter-spacing:-.5px;margin-bottom:3px}
+.user-meta{font-size:14px;color:var(--t3)}
+.user-stats{display:flex;gap:24px;flex-wrap:wrap;margin-top:14px}
+.u-stat .n{font-size:22px;font-weight:800;letter-spacing:-.5px}
+.u-stat .l{font-size:12px;color:var(--t3);font-weight:500}
+.trust-score-ring{display:flex;flex-direction:column;align-items:center;background:var(--gl);border-radius:12px;padding:14px 18px;border:1px solid rgba(0,182,122,.2)}
+.trust-score-num{font-size:28px;font-weight:900;color:var(--gd);letter-spacing:-1px}
+.trust-score-lbl{font-size:11px;color:var(--t3);font-weight:600;text-transform:uppercase;letter-spacing:.5px;margin-top:2px}
+.user-tabs{display:flex;border-bottom:1px solid var(--bdr);margin-bottom:26px}
+.utab{padding:12px 20px;font-size:14px;font-weight:600;cursor:pointer;border-bottom:3px solid transparent;color:var(--t3);transition:all .18s}
+.utab:hover{color:var(--t)}
+.utab.active{color:var(--g);border-bottom-color:var(--g)}
+.ut-panel{display:none}
+.ut-panel.active{display:block}
+.empty-state{text-align:center;padding:56px 20px;color:var(--t3)}
+.empty-icon{font-size:48px;margin-bottom:13px}
+.empty-title{font-size:19px;font-weight:700;margin-bottom:7px;color:var(--t);letter-spacing:-.3px}
+.activity-item{display:flex;gap:13px;padding:13px 0;border-bottom:1px solid var(--bdr)}
+.activity-item:last-child{border-bottom:none}
+.activity-icon{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
+.activity-text{font-size:14px;color:var(--t2);line-height:1.55}
+.activity-text strong{color:var(--t);font-weight:700}
+.activity-time{font-size:12px;color:var(--t3);margin-top:3px}
+
+/* ── ADMIN ── */
+.admin-page{max-width:1200px;margin:0 auto;padding:30px 24px}
+.admin-header{background:var(--navy);color:#fff;border-radius:16px;padding:24px 28px;margin-bottom:24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.admin-title{font-size:22px;font-weight:900;letter-spacing:-.5px}
+.admin-sub{font-size:14px;color:rgba(255,255,255,.6);margin-top:3px}
+.admin-tabs{display:flex;gap:0;border-bottom:1px solid var(--bdr);margin-bottom:24px}
+.atab{padding:11px 20px;font-size:14px;font-weight:600;cursor:pointer;border-bottom:3px solid transparent;color:var(--t3);transition:all .18s}
+.atab:hover{color:var(--t)}
+.atab.active{color:var(--g);border-bottom-color:var(--g)}
+.admin-table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--bdr)}
+.admin-table th{font-size:12px;font-weight:700;color:var(--t3);text-transform:uppercase;letter-spacing:.6px;padding:12px 16px;background:var(--bg2);border-bottom:1px solid var(--bdr);text-align:left}
+.admin-table td{padding:13px 16px;font-size:14px;color:var(--t);border-bottom:1px solid var(--bdr)}
+.admin-table tr:last-child td{border-bottom:none}
+.admin-table tr:hover td{background:var(--bg2)}
+.status-badge{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px}
+.status-pending{background:#fef9c3;color:#92400e}
+.status-verified{background:var(--gl);color:var(--gd)}
+.status-rejected{background:#fee2e2;color:#dc2626}
+.status-active{background:#dbeafe;color:#1e40af}
+.claim-detail-inner{display:none;padding:16px}
+.claim-detail-inner.open{display:block;background:var(--bg2)}
+.approve-btn{background:var(--g);color:#fff;border:none;padding:6px 14px;border-radius:7px;font-size:13px;font-weight:600;cursor:pointer;font-family:'Inter',sans-serif}
+.approve-btn:hover{background:var(--gd)}
+.reject-btn{background:#fee2e2;color:var(--red);border:1px solid #fecaca;padding:6px 14px;border-radius:7px;font-size:13px;font-weight:600;cursor:pointer;font-family:'Inter',sans-serif}
+.reject-btn:hover{background:#fecaca}
+
+/* ── FOR BUSINESS PAGE ── */
+.biz-hero{background:var(--navy);padding:76px 24px;text-align:center;position:relative;overflow:hidden}
+.biz-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 50% 100%,rgba(0,182,122,.13) 0%,transparent 60%);pointer-events:none}
+.biz-hero h1{font-size:44px;font-weight:900;color:#fff;margin-bottom:15px;position:relative;letter-spacing:-1.5px}
+.biz-hero h1 .g{color:var(--g)}
+.biz-hero p{color:rgba(255,255,255,.7);font-size:18px;max-width:500px;margin:0 auto 28px;position:relative}
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.feat-card{background:#fff;border:1px solid var(--bdr);border-radius:var(--rl);padding:26px 22px;transition:all .2s}
+.feat-card:hover{box-shadow:var(--shm);transform:translateY(-2px)}
+.feat-icon{font-size:30px;margin-bottom:12px}
+.feat-title{font-size:16px;font-weight:700;margin-bottom:7px}
+.feat-desc{font-size:14px;color:var(--t2);line-height:1.65}
+.proof-bar{padding:30px 24px;border-bottom:1px solid var(--bdr)}
+.proof-inner{max-width:1140px;margin:0 auto;display:flex;justify-content:center;flex-wrap:wrap}
+.proof-stat{text-align:center;padding:0 34px;border-right:1px solid var(--bdr)}
+.proof-stat:last-child{border-right:none}
+.proof-n{font-size:26px;font-weight:900;color:var(--g);letter-spacing:-1px}
+.proof-l{font-size:13px;color:var(--t3);font-weight:500;margin-top:3px}
+.faq-item{border:1px solid var(--bdr);border-radius:var(--rl);margin-bottom:9px;overflow:hidden}
+.faq-q{padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:15px;transition:background .14s}
+.faq-q:hover{background:var(--bg2)}
+.faq-icon{font-size:18px;color:var(--t3);flex-shrink:0;margin-left:16px}
+.faq-a{display:none;padding:0 20px 16px;font-size:14px;color:var(--t2);line-height:1.75}
+
+/* ── SETTINGS ── */
+.settings-wrap{max-width:640px;margin:0 auto;padding:44px 24px}
+.pg-title{font-size:28px;font-weight:900;margin-bottom:6px;letter-spacing:-.5px}
+.pg-sub{font-size:15px;color:var(--t2);margin-bottom:28px}
+.s-section{background:#fff;border:1px solid var(--bdr);border-radius:var(--rl);padding:24px;margin-bottom:17px}
+.s-section-title{font-size:16px;font-weight:700;margin-bottom:17px}
+.danger-sec{border-color:#fecaca}
+
+/* ── VERIFICATION STATUS ── */
+.vs{border-radius:10px;padding:14px 16px;margin-bottom:20px;display:flex;align-items:flex-start;gap:12px;font-size:14px}
+.vs-pending{background:#fef9c3;border:1px solid #fde68a;color:#92400e}
+.vs-verified{background:var(--gl);border:1px solid rgba(0,182,122,.3);color:var(--gd)}
+
+/* ── FOOTER ── */
+.footer{background:var(--navy);padding:52px 24px 28px}
+.footer-grid{max-width:1140px;margin:0 auto;display:grid;grid-template-columns:1.8fr repeat(4,1fr);gap:40px;margin-bottom:44px}
+.footer-logo{font-size:20px;font-weight:900;color:#fff;margin-bottom:10px;letter-spacing:-.5px}
+.footer-logo span{color:var(--g)}
+.footer-desc{font-size:13px;color:rgba(255,255,255,.5);line-height:1.75}
+.footer-col h4{font-size:11px;font-weight:700;color:#fff;margin-bottom:12px;text-transform:uppercase;letter-spacing:.8px}
+.footer-col a{display:block;font-size:13px;color:rgba(255,255,255,.5);margin-bottom:9px;cursor:pointer;text-decoration:none;transition:color .18s}
+.footer-col a:hover{color:var(--g)}
+.footer-bot{max-width:1140px;margin:0 auto;padding-top:22px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:12px;color:rgba(255,255,255,.35)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:960px){.dash-wrap{grid-template-columns:1fr}.sidebar{display:none}.dash-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}.prof-score{flex-direction:column}.hero-content{grid-template-columns:1fr;text-align:center;padding:60px 24px 52px}.hero-right{display:none}}
+@media(max-width:640px){.hero h1{font-size:34px;letter-spacing:-1px}.nav-srch{display:none}.footer-grid{grid-template-columns:1fr}.biz-hero h1{font-size:28px}.form-row{grid-template-columns:1fr}.wr-title{font-size:22px}.spick{width:44px;height:44px}.spick .ts-star{font-size:30px}}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="nav" id="main-nav">
+  <button class="nav-logo" onclick="nav('home')"><div class="logo-star"></div>Trust<span>Space</span></button>
+  <div class="nav-srch">
+    <input id="nav-q" type="text" placeholder="Search businesses…" onkeydown="if(event.key==='Enter')doSearch(this.value)">
+    <button onclick="doSearch(document.getElementById('nav-q').value)">Search</button>
+  </div>
+  <div class="nav-right">
+    <div class="nav-links">
+      <button class="nav-link" onclick="nav('cats')">Categories</button>
+      <button class="nav-link" onclick="nav('biz')">For Business</button>
+      <button class="nav-link" onclick="requireAuth(()=>nav('write'))">Write Review</button>
+    </div>
+    <div id="nav-auth"></div>
+  </div>
+</nav>
+
+<!-- MODALS -->
+<div class="overlay" id="auth-overlay" onclick="if(event.target===this)closeAuth()"><div class="modal" id="auth-modal"></div></div>
+<div class="overlay" id="claim-overlay" onclick="if(event.target===this)closeClaim()"><div class="modal wide" id="claim-modal"></div></div>
+<div class="toast" id="toast"></div>
+
+<!-- ══════════ HOME ══════════ -->
+<div class="page active" id="pg-home">
+  <div class="hero">
+    <div class="hero-bg"><div class="hero-orb hero-orb-1"></div><div class="hero-orb hero-orb-2"></div></div>
+    <div class="hero-content">
+      <div>
+        <div class="hero-pill"><span class="pdot"></span>🇳🇬 Nigeria's #1 Review Platform</div>
+        <h1>Trust begins with<br><span class="g">honest reviews</span></h1>
+        <p class="hero-sub">Real reviews from real Nigerians on the businesses, brands and services that matter most to you.</p>
+        <div class="hero-srch">
+          <input id="hero-q" type="text" placeholder="Search for a business or brand…" onkeydown="if(event.key==='Enter')doSearch(this.value)">
+          <button onclick="doSearch(document.getElementById('hero-q').value)">Search →</button>
+        </div>
+        <div class="hero-trending">
+          <span class="t-lbl">Trending:</span>
+          <span class="chip" onclick="openBiz(1)">Paystack</span>
+          <span class="chip" onclick="openBiz(2)">Jumia</span>
+          <span class="chip" onclick="openBiz(3)">GTBank</span>
+          <span class="chip" onclick="openBiz(9)">Opay</span>
+          <span class="chip" onclick="openBiz(7)">MTN</span>
+        </div>
+        <div class="hero-stats">
+          <div class="hstat"><div class="n">2.4M+</div><div class="l">Reviews</div></div>
+          <div class="hstat"><div class="n">180K+</div><div class="l">Businesses</div></div>
+          <div class="hstat"><div class="n">36</div><div class="l">States</div></div>
+          <div class="hstat"><div class="n">4.1★</div><div class="l">Platform Score</div></div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="trust-card">
+          <div class="live-badge"><span class="live-dot"></span>Live</div>
+          <div style="font-size:14px;font-weight:700;margin-bottom:16px;display:flex;align-items:center;gap:8px"><div class="logo-star" style="width:14px;height:14px"></div>Top Rated Today</div>
+          <div id="hero-card-revs"></div>
+        </div>
+        <div class="float-card float-1">✓ <span style="color:var(--g);font-weight:700">18,420</span> reviews verified today</div>
+        <div class="float-card float-2">🇳🇬 <span style="color:var(--navy);font-weight:700">4.7</span> Paystack score</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cats-bar"><div class="cats-inner"><div class="cats-lbl">Browse by Category</div><div class="cat-grid" id="home-cats"></div></div></div>
+
+  <div style="background:var(--bg2);padding:52px 0" id="biz-anchor">
+    <div class="wrap">
+      <div style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:8px">
+        <div><div class="sec-title">Top Rated in Nigeria 🇳🇬</div><div class="sec-sub">Based on verified reviews from real Nigerians</div></div>
+        <button class="btn btn-ghost btn-sm" onclick="nav('cats')">All categories →</button>
+      </div>
+      <div class="fbar" id="biz-fbar">
+        <button class="fb active" onclick="filterBiz(this,'all')">All</button>
+        <button class="fb" onclick="filterBiz(this,'Fintech')">Fintech</button>
+        <button class="fb" onclick="filterBiz(this,'E-commerce')">E-commerce</button>
+        <button class="fb" onclick="filterBiz(this,'Logistics')">Logistics</button>
+        <button class="fb" onclick="filterBiz(this,'Food')">Food</button>
+        <button class="fb" onclick="filterBiz(this,'Telecom')">Telecom</button>
+        <button class="fb" onclick="filterBiz(this,'Transport')">Transport</button>
+        <select class="fsort" onchange="sortBiz(this.value)"><option value="rating">Top Rated</option><option value="reviews">Most Reviewed</option></select>
+      </div>
+      <div class="biz-grid" id="biz-grid"></div>
+    </div>
+  </div>
+
+  <div class="cta">
+    <h2>Had an experience?<br>Nigeria deserves to know.</h2>
+    <p>Your honest review helps fellow Nigerians make smarter decisions.</p>
+    <button class="btn btn-primary btn-lg" onclick="requireAuth(()=>nav('write'))">Write a Free Review →</button>
+  </div>
+
+  <div class="section"><div class="wrap">
+    <div class="sec-title">What Nigerians Are Saying</div>
+    <div class="sec-sub">Real reviews from across the country</div>
+    <div class="rev-list" id="home-revs"><div style="text-align:center;padding:40px;color:var(--t3)">Loading…</div></div>
+  </div></div>
+
+  <div style="background:var(--bg2);padding:56px 0"><div class="wrap">
+    <div style="text-align:center;margin-bottom:28px"><div class="sec-title">Why Nigerians trust TrustSpace</div><div class="sec-sub">Built specifically for the Nigerian market</div></div>
+    <div class="feat-grid">
+      <div class="feat-card"><div class="feat-icon">🛡️</div><div class="feat-title">Verified Reviews Only</div><div class="feat-desc">AI-powered + human moderation ensures every review is from a real Nigerian customer with genuine experience.</div></div>
+      <div class="feat-card"><div class="feat-icon">🇳🇬</div><div class="feat-title">Built for Nigeria</div><div class="feat-desc">Covers all 36 states, prices in Naira, designed around the realities of the Nigerian consumer experience.</div></div>
+      <div class="feat-card"><div class="feat-icon">⚖️</div><div class="feat-title">FCCPC Compliant</div><div class="feat-desc">Fully compliant with the Federal Competition & Consumer Protection Commission guidelines.</div></div>
+      <div class="feat-card"><div class="feat-icon">🔒</div><div class="feat-title">NDPR Compliant</div><div class="feat-desc">Your data is protected under Nigeria Data Protection Regulations. No data sold to third parties, ever.</div></div>
+    </div>
+  </div></div>
+
+  <footer class="footer"><div class="footer-grid">
+    <div><div class="footer-logo">★ Trust<span>Space</span></div><div class="footer-desc">Nigeria's home for honest reviews. Helping Nigerians make smarter decisions since 2024. Built in Lagos 🇳🇬.</div></div>
+    <div class="footer-col"><h4>Consumers</h4><a onclick="requireAuth(()=>nav('write'))">Write a Review</a><a onclick="nav('cats')">Browse Categories</a><a onclick="toast('Coming soon!','🔔')">Review Guidelines</a><a onclick="toast('Coming soon!','🔔')">Report a Business</a></div>
+    <div class="footer-col"><h4>Businesses</h4><a onclick="nav('biz')">Business Solutions</a><a onclick="openAuth('signup')">Claim Your Profile</a><a onclick="toast('Coming soon!','📢')">Advertise</a></div>
+    <div class="footer-col"><h4>Company</h4><a onclick="toast('Coming soon!','🏢')">About TrustSpace</a><a onclick="toast('Coming soon!','📰')">Press</a><a onclick="toast('Coming soon!','💼')">Careers</a></div>
+    <div class="footer-col"><h4>Legal</h4><a onclick="toast('Coming soon!','🔒')">Privacy Policy</a><a onclick="toast('Coming soon!','📋')">Terms of Use</a><a onclick="toast('Coming soon!','📄')">NDPR Compliance</a></div>
+  </div><div class="footer-bot"><div>© 2025 TrustSpace Limited · RC 1234567 · Lagos, Nigeria 🇳🇬</div><div>NDPR · FCCPC · CBN Compliant</div></div></footer>
+</div>
+
+<!-- PUBLIC PROFILE -->
+<div class="page" id="pg-profile"><div id="profile-content"></div></div>
+
+<!-- WRITE REVIEW -->
+<div class="page" id="pg-write">
+  <div class="wr-page">
+    <div class="wr-topbar">
+      <button class="wr-back" onclick="wrBack()">← Back</button>
+      <div class="wr-prog-wrap">
+        <div class="wr-prog-lbl" id="wr-lbl">Step 1 of 5</div>
+        <div class="wr-prog-track"><div class="wr-prog-bar" id="wr-bar" style="width:20%"></div></div>
+      </div>
+      <div style="font-size:13px;font-weight:600;color:var(--t2);flex-shrink:0" id="wr-num">1/5</div>
+    </div>
+    <div class="wr-outer"><div class="wr-slider" id="wr-slider">
+      <div class="wr-slide"><div class="wr-inner">
+        <div class="wr-title">Which business are you reviewing?</div>
+        <div class="wr-sub">Search by name to find the right listing</div>
+        <input class="fi" id="wr-biz-q" type="text" placeholder="Type a business name…" oninput="wrBizSearch(this.value)" autocomplete="off" style="margin-bottom:13px">
+        <div id="wr-biz-results"></div>
+        <div id="wr-biz-sel" style="display:none;margin-top:13px;padding:13px;background:var(--gl);border-radius:12px;border:1.5px solid var(--g)"></div>
+        <div class="wr-nav"><button class="wr-next" id="s1-next" onclick="wrNext()" disabled>Next: Rate Experience →</button></div>
+        <div class="step-dots" id="wr-dots"></div>
+      </div></div>
+      <div class="wr-slide"><div class="wr-inner">
+        <div class="wr-title">How was your experience?</div>
+        <div class="wr-sub">Tap a star to set your overall rating</div>
+        <div class="star-picker-row" id="star-picker">
+          <button class="spick" onclick="wrSetStars(1)"><span class="ts-star e" style="font-size:36px"></span></button>
+          <button class="spick" onclick="wrSetStars(2)"><span class="ts-star e" style="font-size:36px"></span></button>
+          <button class="spick" onclick="wrSetStars(3)"><span class="ts-star e" style="font-size:36px"></span></button>
+          <button class="spick" onclick="wrSetStars(4)"><span class="ts-star e" style="font-size:36px"></span></button>
+          <button class="spick" onclick="wrSetStars(5)"><span class="ts-star e" style="font-size:36px"></span></button>
+        </div>
+        <div class="rating-labels"><span>Terrible</span><span>Poor</span><span>Average</span><span>Good</span><span>Excellent</span></div>
+        <div class="rating-fb" id="rating-fb"></div>
+        <div class="wr-nav"><button class="wr-prev" onclick="wrPrev()">← Back</button><button class="wr-next" id="s2-next" onclick="wrNext()" disabled>Next: Write Review →</button></div>
+      </div></div>
+      <div class="wr-slide"><div class="wr-inner">
+        <div class="wr-title">Tell us about your experience</div>
+        <div class="wr-sub">Your words help millions of Nigerians decide</div>
+        <div class="fg"><label class="fl">Review Title <span class="req">*</span></label><input class="fi" id="wr-title-inp" type="text" placeholder="Give your review a headline…" oninput="chkS3()"></div>
+        <div class="fg"><label class="fl">Your Review <span class="req">*</span> <span style="font-weight:400;color:var(--t3)">(min 80 characters)</span></label>
+          <textarea class="fta" id="wr-body" style="min-height:150px" placeholder="What was great or poor? Be specific — mention dates, amounts, branch or product." oninput="wrBodyInput(this)"></textarea>
+          <div class="char-ct" id="char-ct">0 / 80 minimum</div>
+        </div>
+        <div class="form-row">
+          <div class="fg"><label class="fl">Category</label><select class="fse" id="wr-cat"><option>Banking & Fintech</option><option>E-commerce</option><option>Logistics</option><option>Telecoms</option><option>Food & Restaurant</option><option>Health</option><option>Education</option><option>Real Estate</option><option>Travel</option><option>Other</option></select></div>
+          <div class="fg"><label class="fl">Your State</label><select class="fse" id="wr-state"><option>Lagos</option><option>Abuja (FCT)</option><option>Rivers</option><option>Kano</option><option>Oyo</option><option>Anambra</option><option>Delta</option><option>Enugu</option><option>Kaduna</option><option>Ondo</option><option>Ogun</option><option>Imo</option></select></div>
+        </div>
+        <div class="wr-nav"><button class="wr-prev" onclick="wrPrev()">← Back</button><button class="wr-next" id="s3-next" onclick="wrNext()" disabled>Next: Add Photos & Videos →</button></div>
+      </div></div>
+      <div class="wr-slide"><div class="wr-inner">
+        <div class="wr-title">Add photos or videos <span style="font-size:17px;font-weight:400;color:var(--t3)">(optional)</span></div>
+        <div class="wr-sub">Visual evidence makes your review more credible</div>
+        <div class="upload-zone" id="upload-zone">
+          <input type="file" id="media-input" multiple accept="image/*,video/*" onchange="handleFiles(this.files)">
+          <div style="font-size:42px;margin-bottom:11px">📸</div>
+          <div style="font-size:15px;font-weight:700;margin-bottom:5px">Drop photos & videos here</div>
+          <div style="font-size:13px;color:var(--t3);margin-bottom:16px">or click to browse your device</div>
+          <span class="upload-choose">📎 Choose Files</span>
+        </div>
+        <div style="display:flex;gap:12px;margin-top:13px;flex-wrap:wrap">
+          <div style="display:flex;align-items:center;gap:7px;font-size:13px;color:var(--t2);background:var(--bg3);border:1px solid var(--bdr);padding:8px 13px;border-radius:8px">📷 Up to 6 photos</div>
+          <div style="display:flex;align-items:center;gap:7px;font-size:13px;color:var(--t2);background:var(--bg3);border:1px solid var(--bdr);padding:8px 13px;border-radius:8px">🎬 Up to 2 videos (50MB max)</div>
+        </div>
+        <div class="upload-grid" id="upload-preview"></div>
+        <div class="wr-nav"><button class="wr-prev" onclick="wrPrev()">← Back</button><button class="wr-next" onclick="wrNext()">Next: Review & Submit →</button></div>
+      </div></div>
+      <div class="wr-slide"><div class="wr-inner">
+        <div class="wr-title">Review your submission</div>
+        <div class="wr-sub">Check everything looks right before publishing</div>
+        <div class="confirm-card"><div class="confirm-lbl">Business</div><div id="conf-biz" style="display:flex;align-items:center;gap:10px;margin-top:6px"></div></div>
+        <div class="confirm-card"><div class="confirm-lbl">Rating</div><div style="display:flex;align-items:center;gap:10px;margin-top:6px"><div id="conf-stars" class="star-row"></div><span id="conf-rl" style="font-size:14px;font-weight:700"></span></div></div>
+        <div class="confirm-card"><div class="confirm-lbl">Review</div><div style="font-size:16px;font-weight:700;margin:5px 0" id="conf-title"></div><div style="font-size:14px;color:var(--t2);line-height:1.7" id="conf-body"></div></div>
+        <div class="confirm-card" id="conf-media-card" style="display:none"><div class="confirm-lbl">Attached Media</div><div class="upload-grid" id="conf-media" style="margin-top:8px"></div></div>
+        <div class="terms-row"><input type="checkbox" id="wr-terms" onchange="chkTerms()"> I confirm this review is based on my genuine personal experience and I agree to TrustSpace's <a onclick="toast('Opening guidelines…','📋')">Review Guidelines</a> and <a onclick="toast('Opening terms…','📋')">Terms of Use</a></div>
+        <div class="wr-nav"><button class="wr-prev" onclick="wrPrev()">← Edit</button><button class="wr-next" id="submit-btn" onclick="submitReview()" disabled>Publish Review ★</button></div>
+      </div></div>
+    </div></div>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<div class="page" id="pg-cats">
+  <div style="background:var(--navy);padding:44px 24px 34px"><div class="wrap">
+    <button class="back-btn" onclick="nav('home')">← Back to Home</button>
+    <h1 style="font-size:34px;font-weight:900;color:#fff;margin-bottom:7px;letter-spacing:-1px">All Categories</h1>
+    <p style="color:rgba(255,255,255,.6)">Browse 180,000+ businesses across all Nigerian sectors</p>
+  </div></div>
+  <div class="section"><div class="wrap"><div class="cat-grid" id="all-cats"></div></div></div>
+</div>
+
+<!-- FOR BUSINESS -->
+<div class="page" id="pg-biz">
+  <div class="biz-hero">
+    <button class="back-btn" onclick="nav('home')" style="display:flex;margin:0 auto 26px">← Back</button>
+    <h1>Grow Your Business<br>With <span class="g">TrustSpace</span></h1>
+    <p>Nigeria's most trusted review platform. Claim your profile and start building consumer trust today.</p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative">
+      <button class="btn btn-primary btn-lg" onclick="openAuth('signup')">Claim Your Free Profile →</button>
+      <button class="btn btn-ghost btn-lg" style="color:#fff;border-color:rgba(255,255,255,.35)" onclick="toast('Demo booking coming soon!','📞')">Book a Demo</button>
+    </div>
+  </div>
+  <div class="proof-bar"><div class="proof-inner">
+    <div class="proof-stat"><div class="proof-n">180K+</div><div class="proof-l">Businesses Listed</div></div>
+    <div class="proof-stat"><div class="proof-n">2.4M+</div><div class="proof-l">Consumer Reviews</div></div>
+    <div class="proof-stat"><div class="proof-n">8M+</div><div class="proof-l">Monthly Visitors</div></div>
+    <div class="proof-stat"><div class="proof-n">36</div><div class="proof-l">States Covered</div></div>
+  </div></div>
+  <div class="section"><div class="wrap">
+    <div style="text-align:center;margin-bottom:28px"><div class="sec-title">Everything you need to build trust</div><div class="sec-sub">The complete Nigerian business reputation toolkit — all free</div></div>
+    <div class="feat-grid">
+      <div class="feat-card"><div class="feat-icon">📊</div><div class="feat-title">Review Analytics</div><div class="feat-desc">Track rating trends, volume and sentiment over time with actionable insights.</div></div>
+      <div class="feat-card"><div class="feat-icon">🤖</div><div class="feat-title">AI Business Analysis</div><div class="feat-desc">Get AI-powered insights on your reputation, customer sentiment, and competitor positioning.</div></div>
+      <div class="feat-card"><div class="feat-icon">🛡️</div><div class="feat-title">Verified Badge</div><div class="feat-desc">Build instant consumer trust with our official verification badge on your profile.</div></div>
+      <div class="feat-card"><div class="feat-icon">💬</div><div class="feat-title">Reply to Reviews</div><div class="feat-desc">Engage publicly with customers. Show you care about feedback — good and bad.</div></div>
+      <div class="feat-card"><div class="feat-icon">📧</div><div class="feat-title">Review Invitations</div><div class="feat-desc">Invite customers to review via email and SMS after every transaction.</div></div>
+      <div class="feat-card"><div class="feat-icon">🔧</div><div class="feat-title">Website Widget</div><div class="feat-desc">Embed your live TrustSpace rating on your website to convert visitors.</div></div>
+      <div class="feat-card"><div class="feat-icon">📱</div><div class="feat-title">Mobile Dashboard</div><div class="feat-desc">Manage your reputation on the go with our full-featured mobile dashboard.</div></div>
+      <div class="feat-card"><div class="feat-icon">🔗</div><div class="feat-title">API Integration</div><div class="feat-desc">Integrate TrustSpace reviews into your website, app or CRM via REST API.</div></div>
+    </div>
+  </div></div>
+  <div class="section"><div class="wrap" style="max-width:710px">
+    <div style="text-align:center;margin-bottom:26px"><div class="sec-title">FAQs</div></div>
+    <div id="biz-faq"></div>
+  </div></div>
+  <footer class="footer"><div style="max-width:1140px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr 1fr;gap:36px;margin-bottom:32px">
+    <div><div class="footer-logo">★ Trust<span>Space</span></div><div class="footer-desc">Nigeria's home for honest reviews.</div></div>
+    <div class="footer-col"><h4>Product</h4><a onclick="nav('home')">Home</a><a onclick="nav('cats')">Categories</a><a onclick="nav('biz')">For Business</a></div>
+    <div class="footer-col"><h4>Legal</h4><a>Privacy Policy</a><a>Terms of Use</a><a>NDPR Compliance</a></div>
+  </div><div class="footer-bot"><div>© 2025 TrustSpace Limited · Lagos, Nigeria 🇳🇬</div><div>NDPR · FCCPC · CBN Compliant</div></div></footer>
+</div>
+
+<!-- USER PROFILE -->
+<div class="page" id="pg-user">
+  <div style="background:var(--navy);padding:22px 24px 18px"><div class="wrap"><button class="back-btn" onclick="nav('home')">← Back to Home</button></div></div>
+  <div id="user-content"></div>
+</div>
+
+<!-- BUSINESS DASHBOARD -->
+<div class="page" id="pg-dash">
+  <div class="dash-wrap">
+    <div class="sidebar">
+      <div class="sb-logo">★ <span>Trust</span>Space</div>
+      <div class="sb-sec">Dashboard</div>
+      <button class="sb-item active" onclick="showDash(this,'overview')"><span class="sb-icon">📊</span>Overview</button>
+      <button class="sb-item" onclick="showDash(this,'reviews')"><span class="sb-icon">⭐</span>Reviews <span class="notif-badge" id="unread-badge">3</span></button>
+      <button class="sb-item" onclick="showDash(this,'analytics')"><span class="sb-icon">📈</span>Analytics</button>
+      <button class="sb-item" onclick="showDash(this,'ai')"><span class="sb-icon">🤖</span>AI Analysis</button>
+      <button class="sb-item" onclick="showDash(this,'competitors')"><span class="sb-icon">🏁</span>Competitors</button>
+      <div class="sb-div"></div>
+      <div class="sb-sec">Business</div>
+      <button class="sb-item" onclick="showDash(this,'bizprof')"><span class="sb-icon">🏢</span>Business Profile</button>
+      <button class="sb-item" onclick="showDash(this,'verification')"><span class="sb-icon">🛡️</span>Verification</button>
+      <button class="sb-item" onclick="showDash(this,'invite')"><span class="sb-icon">📧</span>Invite Customers</button>
+      <button class="sb-item" onclick="showDash(this,'widget')"><span class="sb-icon">🔧</span>Review Widget</button>
+      <div class="sb-div"></div>
+      <div class="sb-sec">Account</div>
+      <button class="sb-item" onclick="showDash(this,'account')"><span class="sb-icon">👤</span>Account Settings</button>
+      <button class="sb-item" onclick="nav('home')"><span class="sb-icon">🌐</span>Back to Site</button>
+      <button class="sb-item" onclick="logout()"><span class="sb-icon">🚪</span>Sign Out</button>
+    </div>
+    <div class="dash-main" id="dash-main"></div>
+  </div>
+</div>
+
+<!-- ADMIN -->
+<div class="page" id="pg-admin"><div id="admin-content"></div></div>
+
+<!-- SETTINGS -->
+<div class="page" id="pg-settings">
+  <div style="background:var(--navy);padding:22px 24px 18px"><div class="wrap"><button class="back-btn" onclick="nav('home')">← Back</button></div></div>
+  <div id="settings-content"></div>
+</div>
+
+<script>
+/* ══════════════ ADMIN CREDS ══════════════ */
+const ADMIN={email:'contact@blackhabit.co.uk',pw:'@Emmadjben101'};
+
+/* ══════════════ DATA ══════════════ */
+const CATS=[{icon:'🏦',name:'Banking & Finance',count:'12,400+',cat:'Banking'},{icon:'🛒',name:'E-commerce',count:'8,200+',cat:'E-commerce'},{icon:'📱',name:'Telecoms',count:'4,100+',cat:'Telecom'},{icon:'🚚',name:'Logistics',count:'6,300+',cat:'Logistics'},{icon:'🍽️',name:'Food & Drinks',count:'22,000+',cat:'Food Delivery'},{icon:'🏥',name:'Health',count:'9,800+',cat:'Health'},{icon:'📚',name:'Education',count:'5,600+',cat:'Education'},{icon:'🏘️',name:'Real Estate',count:'3,900+',cat:'Real Estate'},{icon:'✈️',name:'Travel',count:'2,700+',cat:'Transport'},{icon:'💡',name:'Energy',count:'1,800+',cat:'Energy'},{icon:'🛡️',name:'Insurance',count:'2,100+',cat:'Insurance'},{icon:'💼',name:'Business Services',count:'7,400+',cat:'Business'}];
+
+const BIZ=[
+{id:1,name:'Paystack',category:'Fintech',city:'Lagos',rating:4.7,reviewCount:18420,verified:true,claimed:true,logo:'PS',color:'#0A2D4A',website:'paystack.com',phone:'+234 1 628 0000',address:'126B Joel Ogunnaike St, Ikeja, Lagos',founded:'2015',employees:'200-500',description:"Nigeria's leading payment infrastructure. Accept payments from anyone, anywhere.",about:"Paystack helps businesses in Africa get paid by anyone, anywhere. Founded in 2015 and acquired by Stripe in 2020.",breakdown:[68,16,8,4,4],tags:['Payments','API','POS','Checkout'],responseRate:'98%',responseTime:'Within 2 hours'},
+{id:2,name:'Jumia Nigeria',category:'E-commerce',city:'Lagos',rating:3.4,reviewCount:42100,verified:true,claimed:true,logo:'JN',color:'#D07010',website:'jumia.com.ng',phone:'+234 1 888 8888',address:'12A Akin Adesola Street, Victoria Island',founded:'2012',employees:'1000+',description:"Africa's largest e-commerce marketplace. Shop electronics, fashion, groceries and more.",about:"Jumia is Africa's leading e-commerce platform providing customers access to millions of products with nationwide delivery.",breakdown:[28,16,14,12,30],tags:['Shopping','Delivery','Fashion','Electronics'],responseRate:'75%',responseTime:'Within 48 hours'},
+{id:3,name:'GTBank',category:'Banking',city:'Lagos',rating:3.8,reviewCount:31200,verified:true,claimed:true,logo:'GT',color:'#D07000',website:'gtbank.com',phone:'+234 1 448 0000',address:'Plot 635, Akin Adesola Street, Victoria Island',founded:'1990',employees:'10,000+',description:"Guaranty Trust Bank — one of Nigeria's most innovative financial institutions.",about:"GTBank provides commercial and retail banking services to individuals and businesses across Nigeria.",breakdown:[30,24,18,12,16],tags:['Banking','Mobile App','Loans','Cards'],responseRate:'80%',responseTime:'Within 24 hours'},
+{id:4,name:'Konga',category:'E-commerce',city:'Lagos',rating:3.2,reviewCount:24800,verified:false,claimed:false,logo:'KG',color:'#B03010',website:'konga.com',phone:'+234 1 700 0000',address:'2b Olatunji Moore Street, Victoria Island',founded:'2012',employees:'500-1000',description:"Shop online for electronics, phones, fashion and more with same-day delivery.",about:"Konga.com is one of Nigeria's largest online marketplaces connecting buyers with sellers.",breakdown:[24,18,16,14,28],tags:['Shopping','Electronics','Groceries','Fashion'],responseRate:'60%',responseTime:'Within 72 hours'},
+{id:5,name:'GIG Logistics',category:'Logistics',city:'Lagos',rating:4.3,reviewCount:9800,verified:true,claimed:true,logo:'GIG',color:'#1E3A5F',website:'giglogistics.com',phone:'+234 700 444 4444',address:'GIG Bus Terminal, 45 Eric Moore Road, Surulere',founded:'2012',employees:'500-1000',description:"Nigeria's premier logistics company. Reliable nationwide parcel delivery.",about:"GIG Logistics provides shipping solutions across West Africa with a nationwide network spanning all 36 states.",breakdown:[52,24,12,6,6],tags:['Delivery','Tracking','Nationwide','Haulage'],responseRate:'92%',responseTime:'Within 12 hours'},
+{id:6,name:'Chowdeck',category:'Food Delivery',city:'Lagos',rating:4.5,reviewCount:14300,verified:false,claimed:false,logo:'CD',color:'#D05520',website:'chowdeck.com',phone:'+234 800 246 9325',address:'14 Adeola Odeku Street, Victoria Island',founded:'2021',employees:'100-200',description:"Fast food delivery from your favourite restaurants in Lagos, Abuja and Port Harcourt.",about:"Chowdeck connects customers with the best restaurants. Known for fast delivery and wide selection.",breakdown:[58,22,10,5,5],tags:['Food','Delivery','Restaurants','Fast'],responseRate:'85%',responseTime:'Within 24 hours'},
+{id:7,name:'MTN Nigeria',category:'Telecom',city:'Lagos',rating:3.1,reviewCount:88000,verified:true,claimed:true,logo:'MTN',color:'#3A3A3A',website:'mtnonline.com',phone:'180',address:'MTN House, 1 Molade Okoya-Thomas Street, VI',founded:'2001',employees:'5000+',description:"Nigeria's largest telco. Mobile voice, data, MoMo and digital services for all.",about:"MTN Nigeria is Nigeria's largest mobile network operator with over 80 million subscribers.",breakdown:[22,16,14,14,34],tags:['Network','Data','5G','MoMo'],responseRate:'70%',responseTime:'Within 48 hours'},
+{id:8,name:'Flutterwave',category:'Fintech',city:'Lagos',rating:4.4,reviewCount:12600,verified:true,claimed:true,logo:'FW',color:'#B07820',website:'flutterwave.com',phone:'+234 1 888 5353',address:'55b Bode Thomas, Surulere',founded:'2016',employees:'500+',description:"Pan-African payment solutions for businesses of all sizes.",about:"Flutterwave provides payment infrastructure for global merchants and payment service providers across Africa.",breakdown:[55,22,12,6,5],tags:['Payments','Global','B2B','API'],responseRate:'90%',responseTime:'Within 24 hours'},
+{id:9,name:'Opay',category:'Fintech',city:'Lagos',rating:3.9,reviewCount:35400,verified:true,claimed:true,logo:'OP',color:'#157A65',website:'opayweb.com',phone:'+234 1 700 6729',address:'ASPAMDA Trade Fair Complex, Lagos',founded:'2018',employees:'2000+',description:"Nigeria's fast-growing digital bank. Send money, pay bills, buy airtime and access loans.",about:"OPay is a leading fintech providing digital banking, payments, savings and lending. Over 35 million users.",breakdown:[38,22,16,10,14],tags:['Digital Bank','Transfers','Bills','Savings'],responseRate:'78%',responseTime:'Within 24 hours'},
+{id:10,name:'Chicken Republic',category:'Food & Restaurant',city:'Lagos',rating:4.1,reviewCount:28600,verified:true,claimed:true,logo:'CR',color:'#A03020',website:'chickenrepublic.com',phone:'+234 1 277 5555',address:'22 Saka Tinubu Street, Victoria Island',founded:'2004',employees:'5000+',description:"Nigeria's favourite QSR chain. 200+ locations nationwide.",about:"Chicken Republic is one of sub-Saharan Africa's largest restaurant chains with over 200 outlets.",breakdown:[42,28,16,8,6],tags:['QSR','Chicken','Nationwide','Delivery'],responseRate:'72%',responseTime:'Within 48 hours'},
+{id:11,name:'Airtel Nigeria',category:'Telecom',city:'Lagos',rating:3.3,reviewCount:64200,verified:true,claimed:true,logo:'AIR',color:'#A01010',website:'airtel.com.ng',phone:'+234 802 000 1111',address:'Churchgate Tower, Plot PC 30, Afribank Street, VI',founded:'2001',employees:'3000+',description:"Nigeria's second largest telco. Affordable data plans and clear calls.",about:"Airtel Networks Limited is Nigeria's second largest mobile operator serving over 55 million subscribers.",breakdown:[24,18,18,14,26],tags:['Network','Data','4G','Airtime'],responseRate:'68%',responseTime:'Within 48 hours'},
+{id:12,name:'Bolt Nigeria',category:'Transport',city:'Lagos',rating:3.7,reviewCount:19800,verified:true,claimed:false,logo:'BO',color:'#1A8A5A',website:'bolt.eu/ng',phone:'In-app support',address:'Plot 1681 Olakunle Bakare Close, Victoria Island',founded:'2016',employees:'200-500',description:"Affordable ride-hailing in Nigeria. Available in Lagos, Abuja and Port Harcourt.",about:"Bolt offers affordable rides with safety features including trip sharing and SOS alerts.",breakdown:[32,22,20,14,12],tags:['Ride-hailing','Affordable','Safe','Fast'],responseRate:'65%',responseTime:'Within 72 hours'},
+];
+
+const BASE_REVS=[
+{id:1,businessId:1,authorName:'Emeka O.',authorCity:'Lagos',rating:5,title:'Absolutely seamless payment integration',body:"Integrated Paystack into my store in under 2 hours. Documentation is excellent, support responds within minutes. Withdrawals are instant. Best payment gateway in Nigeria.",helpful:34,verified:true,createdAt:new Date(Date.now()-7200000).toISOString(),businessName:'Paystack',reply:{text:"Thank you so much, Emeka! We're thrilled to be part of your business journey. 🙌",author:'Paystack Support',date:'1 day ago'}},
+{id:2,businessId:2,authorName:'Aisha B.',authorCity:'Abuja',rating:2,title:'Delivery delays and poor customer service',body:"Ordered a phone supposed to arrive in 3-5 days. Waited 3 weeks. Customer care gave different stories. Box arrived damaged. Very disappointing.",helpful:156,verified:true,createdAt:new Date(Date.now()-18000000).toISOString(),businessName:'Jumia Nigeria',reply:null},
+{id:3,businessId:5,authorName:'Chidi N.',authorCity:'Enugu',rating:5,title:'Reliable interstate delivery every time',body:"Using GIG for my Enugu-Lagos deliveries for 2 years. Never lost a package. Tracking is accurate, customer service picks up.",helpful:88,verified:true,createdAt:new Date(Date.now()-86400000).toISOString(),businessName:'GIG Logistics',reply:{text:"Thank you Chidi! We're proud to be your logistics partner. See you on the next delivery! 🚚",author:'GIG Logistics Team',date:'23 hours ago'}},
+{id:4,businessId:6,authorName:'Fatima M.',authorCity:'Lagos',rating:4,title:'Fast delivery but app occasionally crashes',body:"Food always arrives hot and on time. Restaurant selection has grown massively. Minor app bugs but nothing deal-breaking.",helpful:42,verified:false,createdAt:new Date(Date.now()-172800000).toISOString(),businessName:'Chowdeck',reply:null},
+{id:5,businessId:3,authorName:'Tobi A.',authorCity:'Lagos',rating:3,title:'Good bank but the app needs serious work',body:"GTBank used to be my favourite but the mobile app keeps failing during transfers. Error messages with no explanation. Please invest in your tech.",helpful:213,verified:true,createdAt:new Date(Date.now()-259200000).toISOString(),businessName:'GTBank',reply:null},
+{id:6,businessId:8,authorName:'Ngozi I.',authorCity:'Port Harcourt',rating:5,title:'Best solution for international payments',body:"We use Flutterwave to receive payments from US and UK clients. Setup was straightforward, fees reasonable.",helpful:67,verified:true,createdAt:new Date(Date.now()-345600000).toISOString(),businessName:'Flutterwave',reply:{text:"Thank you Ngozi! We're so glad Flutterwave is helping your business grow globally. 🌍",author:'Flutterwave Support',date:'3 days ago'}},
+{id:7,businessId:9,authorName:'Kabiru M.',authorCity:'Kano',rating:2,title:'Account frozen without explanation',body:"My account was frozen without notice. Could not access funds for 6 days. Customer care constantly busy. Nearly missed rent payment.",helpful:198,verified:true,createdAt:new Date(Date.now()-432000000).toISOString(),businessName:'Opay',reply:null},
+];
+
+const FAQS=[
+{q:'How do I claim my business profile?',a:"Click 'Claim Your Profile', sign up as a Business account, then complete our 4-step verification: personal info, business documents (CAC), government-issued ID, and submission. Our team reviews all claims within 48 hours."},
+{q:'What ID is required for verification?',a:"We require a valid government-issued photo ID (NIN slip, Driver's Licence, Voter's Card, or International Passport) for the person claiming the profile, plus a CAC Certificate or BN Form."},
+{q:'Are TrustSpace reviews verified?',a:"Yes. All reviews go through our AI-powered verification system and human moderation. We cross-check accounts, flag suspicious patterns and remove fake reviews within 24 hours."},
+{q:'Can I respond to reviews?',a:"Yes — responding to reviews is completely free for all claimed, verified business profiles on TrustSpace."},
+{q:'How does TrustSpace comply with Nigerian law?',a:"TrustSpace operates in full compliance with NDPR, FCCPC guidelines, and CBN regulations where applicable."},
+{q:'Can I remove a negative review?',a:"We cannot remove reviews because they are negative. If a review violates our guidelines, flag it for investigation. We investigate within 48 hours."},
+];
+
+/* ══════════════ STATE ══════════════ */
+const S={user:null,token:null,bizList:[],currentBizId:null};
+const WR={step:0,stars:0,title:'',body:'',media:[],selBiz:null};
+const STEPS=['Find a Business','Rate Experience','Write Your Review','Add Photos & Videos','Review & Submit'];
+const R_MSGS={1:'😤 Terrible',2:'😞 Poor — below expectations',3:'😐 Average',4:'😊 Good — mostly satisfied',5:'🌟 Excellent — fantastic!'};
+const R_LABELS={1:'Terrible',2:'Poor',3:'Average',4:'Good',5:'Excellent'};
+const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+let mediaStore=[];let claimIdDocs=[];
+
+/* ══════════════ SESSION ══════════════ */
+function loadSess(){try{S.token=localStorage.getItem('ts_tok');const u=localStorage.getItem('ts_u');if(u)S.user=JSON.parse(u)}catch(e){}}
+function saveSess(u,t){S.user=u;S.token=t;try{localStorage.setItem('ts_u',JSON.stringify(u));if(t)localStorage.setItem('ts_tok',t)}catch(e){}}
+function clearSess(){S.user=null;S.token=null;try{localStorage.removeItem('ts_u');localStorage.removeItem('ts_tok')}catch(e){}}
+function loggedIn(){return!!S.user}
+function isAdmin(){return S.user&&S.user.isAdmin}
+function requireAuth(cb){loggedIn()?cb():openAuth('signup')}
+
+/* ══════════════ NAVIGATION ══════════════ */
+const PG={home:'pg-home',profile:'pg-profile',write:'pg-write',cats:'pg-cats',biz:'pg-biz',user:'pg-user',dash:'pg-dash',admin:'pg-admin',settings:'pg-settings'};
+function nav(k){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  const id=PG[k]||'pg-home';
+  document.getElementById(id)?.classList.add('active');
+  window.scrollTo(0,0);closeDD();
+  if(id==='pg-user')renderUser();
+  if(id==='pg-dash')renderDash();
+  if(id==='pg-settings')renderSettings();
+  if(id==='pg-admin')renderAdmin();
+}
+function closeDD(){document.getElementById('main-dd')?.classList.remove('open')}
+document.addEventListener('click',e=>{if(!e.target.closest('.av-wrap'))closeDD()});
+
+function updateNav(){
+  const el=document.getElementById('nav-auth');if(!el)return;
+  if(S.user){
+    const init=S.user.name.split(' ').map(w=>w[0]).join('').slice(0,2).toUpperCase();
+    el.innerHTML=`<div class="av-wrap"><div class="av" style="background:${S.user.avatarColor||'#0A2D4A'}" onclick="document.getElementById('main-dd').classList.toggle('open')">${init}</div>
+      <div class="dd" id="main-dd">
+        <div class="dd-head"><div class="dd-name">${S.user.name}</div><div class="dd-email">${S.user.email}</div></div>
+        <div class="dd-div"></div>
+        <div class="dd-item" onclick="nav('user');closeDD()">👤 My Profile</div>
+        <div class="dd-item" onclick="requireAuth(()=>nav('write'));closeDD()">✏️ Write a Review</div>
+        ${S.user.accountType==='business'?`<div class="dd-item" onclick="nav('dash');closeDD()">📊 Business Dashboard</div>`:''}
+        ${S.user.isAdmin?`<div class="dd-item" onclick="nav('admin');closeDD()">🔑 Admin Panel</div>`:''}
+        <div class="dd-div"></div>
+        <div class="dd-item" onclick="nav('settings');closeDD()">⚙️ Settings</div>
+        <div class="dd-item red" onclick="logout()">🚪 Sign Out</div>
+      </div></div>`;
+  }else{
+    el.innerHTML=`<button class="btn btn-ghost btn-sm" onclick="openAuth('login')">Sign In</button>
+      <button class="btn btn-primary btn-sm" onclick="openAuth('signup')" style="margin-left:6px">Sign Up</button>`;
+  }
+}
+function logout(){clearSess();updateNav();nav('home');toast('Signed out. See you soon! 👋')}
+
+/* ══════════════ TOAST ══════════════ */
+function toast(msg,icon='✓'){
+  const el=document.getElementById('toast');
+  el.innerHTML=`<span>${icon}</span><span>${msg}</span>`;
+  el.classList.add('show');clearTimeout(el._t);
+  el._t=setTimeout(()=>el.classList.remove('show'),3200);
+}
+
+/* ══════════════ HELPERS ══════════════ */
+function starsHTML(n,sz=13){return Array.from({length:5},(_,i)=>`<span class="ts-star${i<Math.floor(n)?'':' e'}" style="font-size:${sz}px"></span>`).join('')}
+function starRow(n,sz=13){return`<span class="star-row">${starsHTML(n,sz)}</span>`}
+function trustInfo(r){if(r>=4.5)return['Excellent','tl-excellent'];if(r>=4)return['Great','tl-great'];if(r>=3.5)return['Good','tl-good'];if(r>=3)return['Average','tl-average'];return['Poor','tl-poor']}
+function fmt(n){return Number(n).toLocaleString()}
+function timeAgo(iso){const d=Math.floor((Date.now()-new Date(iso))/1000);if(d<60)return'just now';if(d<3600)return`${Math.floor(d/60)}m ago`;if(d<86400)return`${Math.floor(d/3600)}h ago`;return`${Math.floor(d/86400)}d ago`}
+function showFe(id,show=true){document.getElementById(id)?.classList.toggle('show',show)}
+function tglPw(id,btn){const el=document.getElementById(id);if(!el)return;el.type=el.type==='password'?'text':'password';btn.textContent=el.type==='password'?'👁':'🙈'}
+function pwStr(pw){let s=0;if(pw.length>=8)s++;if(/[A-Z]/.test(pw))s++;if(/[0-9]/.test(pw))s++;if(/[^A-Za-z0-9]/.test(pw))s++;const C=[['',''],['25%','#ef4444','Weak'],['50%','#f59e0b','Fair'],['75%','#3b82f6','Good'],['100%','#16a34a','Strong']][s];const f=document.getElementById('str-f');if(f){f.style.width=C[0];f.style.background=C[1]}const l=document.getElementById('str-l');if(l){l.textContent=C[2]?'Strength: '+C[2]:'';l.style.color=C[1]}}
+
+/* ══════════════ AUTH ══════════════ */
+let authMode='login';
+function openAuth(m){authMode=m;renderAuth();document.getElementById('auth-overlay').classList.add('open')}
+function closeAuth(){document.getElementById('auth-overlay').classList.remove('open')}
+function switchAuth(m){authMode=m;renderAuth()}
+function renderAuth(){document.getElementById('auth-modal').innerHTML=authMode==='login'?buildLogin():authMode==='signup'?buildSignup():buildForgot()}
+
+function buildLogin(){return`
+  <button class="modal-x" onclick="closeAuth()">✕</button>
+  <div class="modal-brand"><div class="mbstar"></div><div class="mb-name">Trust<span>Space</span></div></div>
+  <div class="modal-title">Welcome back</div>
+  <div class="modal-sub">Sign in to your TrustSpace account</div>
+  <button class="social-btn" onclick="socialLogin('Google')"><img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" width="18" alt=""> Continue with Google</button>
+  <div class="auth-div"><span>or sign in with email</span></div>
+  <div class="fg"><label class="fl">Email</label><input class="fi" id="l-email" type="email" placeholder="you@example.com"><div class="fe" id="err-l-email">Please enter a valid email</div></div>
+  <div class="fg"><label class="fl">Password</label><div class="pw-wrap"><input class="fi" id="l-pw" type="password" placeholder="Your password"><button class="pw-eye" onclick="tglPw('l-pw',this)" type="button">👁</button></div><div class="fe" id="err-l-pw">Incorrect email or password</div></div>
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px">
+    <label style="display:flex;align-items:center;gap:7px;font-size:13px;cursor:pointer"><input type="checkbox" style="accent-color:var(--g)"> Remember me</label>
+    <a style="font-size:13px;color:var(--g);cursor:pointer;font-weight:600" onclick="switchAuth('forgot')">Forgot password?</a>
+  </div>
+  <button class="btn btn-primary" style="width:100%;padding:13px;font-size:15px;border-radius:10px" onclick="doLogin()">Sign In →</button>
+  <div class="auth-sw">No account? <a onclick="switchAuth('signup')">Sign up free</a></div>`}
+
+function buildSignup(){return`
+  <button class="modal-x" onclick="closeAuth()">✕</button>
+  <div class="modal-brand"><div class="mbstar"></div><div class="mb-name">Trust<span>Space</span></div></div>
+  <div class="modal-title">Create your account</div>
+  <div class="modal-sub">Join millions of Nigerians sharing honest reviews</div>
+  <button class="social-btn" onclick="socialLogin('Google')"><img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" width="18" alt=""> Continue with Google</button>
+  <div class="auth-div"><span>or sign up with email</span></div>
+  <div class="form-row">
+    <div class="fg"><label class="fl">First Name <span class="req">*</span></label><input class="fi" id="s-first" type="text" placeholder="Emeka"><div class="fe" id="err-s-first">Required</div></div>
+    <div class="fg"><label class="fl">Last Name <span class="req">*</span></label><input class="fi" id="s-last" type="text" placeholder="Okonkwo"><div class="fe" id="err-s-last">Required</div></div>
+  </div>
+  <div class="fg"><label class="fl">Email <span class="req">*</span></label><input class="fi" id="s-email" type="email" placeholder="you@example.com"><div class="fe" id="err-s-email">Enter a valid email</div></div>
+  <div class="fg"><label class="fl">Account Type <span class="req">*</span></label><select class="fse" id="s-type"><option value="consumer">Consumer — Read &amp; write reviews</option><option value="business">Business — Manage my company profile</option></select></div>
+  <div class="fg"><label class="fl">State <span class="req">*</span></label><select class="fse" id="s-state"><option>Lagos</option><option>Abuja (FCT)</option><option>Rivers</option><option>Kano</option><option>Oyo</option><option>Anambra</option><option>Delta</option><option>Enugu</option><option>Kaduna</option><option>Ondo</option><option>Ogun</option><option>Imo</option></select></div>
+  <div class="fg"><label class="fl">Password <span class="req">*</span></label><div class="pw-wrap"><input class="fi" id="s-pw" type="password" placeholder="Min 8 characters" oninput="pwStr(this.value)"><button class="pw-eye" onclick="tglPw('s-pw',this)" type="button">👁</button></div><div class="str-bar"><div class="str-fill" id="str-f"></div></div><div class="str-lbl" id="str-l"></div><div class="fe" id="err-s-pw">Password must be at least 8 characters</div></div>
+  <div class="fg"><label style="display:flex;align-items:flex-start;gap:10px;font-size:13px;cursor:pointer;line-height:1.55"><input type="checkbox" id="s-terms" style="margin-top:3px;accent-color:var(--g);width:15px;height:15px;flex-shrink:0"> I agree to TrustSpace's <a href="#" style="color:var(--g);font-weight:600" onclick="return false">Terms of Use</a> and <a href="#" style="color:var(--g);font-weight:600" onclick="return false">Privacy Policy</a></label><div class="fe" id="err-s-terms">You must agree to continue</div></div>
+  <button class="btn btn-primary" style="width:100%;padding:13px;font-size:15px;border-radius:10px" onclick="doSignup()">Create Account →</button>
+  <div class="auth-sw">Already have an account? <a onclick="switchAuth('login')">Sign in</a></div>`}
+
+function buildForgot(){return`
+  <button class="modal-x" onclick="closeAuth()">✕</button>
+  <div class="modal-brand"><div class="mbstar"></div><div class="mb-name">Trust<span>Space</span></div></div>
+  <div class="modal-title">Reset your password</div>
+  <div class="modal-sub">We'll send a reset link to your email</div>
+  <div class="fg"><label class="fl">Email</label><input class="fi" id="f-email" type="email" placeholder="you@example.com"><div class="fe" id="err-f-email">Enter a valid email</div></div>
+  <button class="btn btn-primary" style="width:100%;padding:13px;font-size:15px;border-radius:10px" onclick="doForgot()">Send Reset Link →</button>
+  <div class="auth-sw"><a onclick="switchAuth('login')">← Back to sign in</a></div>`}
+
+function doLogin(){
+  const email=document.getElementById('l-email')?.value||'';
+  const pw=document.getElementById('l-pw')?.value||'';
+  let ok=true;
+  if(!email.match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)){showFe('err-l-email');ok=false}else showFe('err-l-email',false);
+  if(!pw){showFe('err-l-pw');ok=false}else showFe('err-l-pw',false);
+  if(!ok)return;
+  if(email.toLowerCase()===ADMIN.email&&pw===ADMIN.pw){
+    const u={name:'TrustSpace Admin',email,accountType:'admin',isAdmin:true,state:'Lagos',avatarColor:'#0d1b2a',reviewCount:0,joinedAt:new Date().toISOString()};
+    saveSess(u,'admin-tok');closeAuth();updateNav();toast('Welcome, Admin! 🔑');setTimeout(()=>nav('admin'),400);return;
+  }
+  let users=[];try{users=JSON.parse(localStorage.getItem('ts_users')||'[]')}catch(e){}
+  const found=users.find(u=>u.email===email.toLowerCase());
+  const u=found||{name:'Demo User',email,accountType:'consumer',state:'Lagos',avatarColor:'#0A2D4A',reviewCount:0,joinedAt:new Date().toISOString()};
+  saveSess(u,'tok-'+Date.now());closeAuth();updateNav();
+  toast(`Welcome back, ${u.name.split(' ')[0]}! 👋`);
+  if(u.accountType==='business')setTimeout(()=>nav('dash'),400);
+}
+
+function doSignup(){
+  const first=document.getElementById('s-first')?.value||'';
+  const last=document.getElementById('s-last')?.value||'';
+  const email=document.getElementById('s-email')?.value||'';
+  const pw=document.getElementById('s-pw')?.value||'';
+  const type=document.getElementById('s-type')?.value||'consumer';
+  const state=document.getElementById('s-state')?.value||'Lagos';
+  const terms=document.getElementById('s-terms')?.checked;
+  let ok=true;
+  if(!first){showFe('err-s-first');ok=false}else showFe('err-s-first',false);
+  if(!last){showFe('err-s-last');ok=false}else showFe('err-s-last',false);
+  if(!email.match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)){showFe('err-s-email');ok=false}else showFe('err-s-email',false);
+  if(pw.length<8){showFe('err-s-pw');ok=false}else showFe('err-s-pw',false);
+  if(!terms){showFe('err-s-terms');ok=false}else showFe('err-s-terms',false);
+  if(!ok)return;
+  const colors=['#0A2D4A','#1E3A5F','#7c3aed','#be185d','#1e40af','#065f46'];
+  const u={name:`${first} ${last}`,email:email.toLowerCase(),accountType:type,state,avatarColor:colors[Math.floor(Math.random()*colors.length)],reviewCount:0,joinedAt:new Date().toISOString()};
+  let users=[];try{users=JSON.parse(localStorage.getItem('ts_users')||'[]')}catch(e){}
+  if(users.find(x=>x.email===u.email)){toast('An account with this email already exists','⚠️');return}
+  users.push(u);try{localStorage.setItem('ts_users',JSON.stringify(users))}catch(e){}
+  saveSess(u,'tok-'+Date.now());closeAuth();updateNav();
+  toast(`Welcome to TrustSpace, ${first}! 🎉`);
+  if(type==='business')setTimeout(()=>nav('dash'),500);
+}
+
+function doForgot(){
+  const email=document.getElementById('f-email')?.value||'';
+  if(!email.match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)){showFe('err-f-email');return}
+  closeAuth();toast('Reset link sent 📧');
+}
+
+function socialLogin(p){
+  const u={name:'Emeka Okonkwo',email:'emeka@demo.com',accountType:'consumer',state:'Lagos',avatarColor:'#0A2D4A',reviewCount:3,joinedAt:new Date().toISOString()};
+  saveSess(u,'social-tok');closeAuth();updateNav();toast(`Signed in with ${p} 👋`);
+}
+
+/* ══════════════ HOME ══════════════ */
+function renderHome(){
+  const hc=document.getElementById('hero-card-revs');
+  if(hc)hc.innerHTML=BIZ.slice(0,4).map(b=>`<div class="trust-biz-row"><div class="trust-biz-logo" style="background:${b.color}">${b.logo}</div><div style="flex:1;min-width:0"><div class="trust-biz-name">${b.name}</div><div class="trust-biz-cat">${b.category}</div></div><div><div style="display:flex;gap:2px;margin-bottom:2px">${starsHTML(b.rating,10)}</div><div class="trust-biz-score">${b.rating}</div></div></div>`).join('');
+  renderCatGrid('home-cats',CATS.slice(0,12));
+  S.bizList=[...BIZ];renderBizGrid(S.bizList);
+  renderHomeRevs();
+}
+
+function renderCatGrid(id,cats){
+  const el=document.getElementById(id);if(!el)return;
+  el.innerHTML=cats.map(c=>`<div class="cat-card" onclick="filterToCategory('${c.cat}')"><div class="cat-icon">${c.icon}</div><div class="cat-name">${c.name}</div><div class="cat-count">${c.count}</div></div>`).join('');
+}
+
+function renderBizGrid(list){
+  const el=document.getElementById('biz-grid');if(!el)return;
+  if(!list.length){el.innerHTML='<div style="text-align:center;padding:40px;color:var(--t3);grid-column:1/-1">No businesses found.</div>';return}
+  el.innerHTML=list.map(b=>{
+    const[tl,tc]=trustInfo(b.rating);
+    return`<div class="biz-card" onclick="openBiz(${b.id})">
+      ${b.verified?'<div class="v-badge">✓ Verified</div>':''}
+      <div class="biz-head">
+        <div class="biz-logo" style="background:${b.color}">${b.logo}</div>
+        <div style="flex:1;min-width:0"><div class="biz-name">${b.name}</div><div class="biz-cat">${b.category} · ${b.city}</div>
+          <div class="r-row">${starRow(b.rating,13)}<span class="r-num">${b.rating}</span><span class="r-ct">${fmt(b.reviewCount)} reviews</span></div>
+        </div>
+      </div>
+      <div class="biz-desc">${b.description}</div>
+      <div class="biz-tags">${(b.tags||[]).map(t=>`<span class="tag">${t}</span>`).join('')}</div>
+      <div class="trust-strip"><div class="t-bg"><div class="t-fg" style="width:${b.rating/5*100}%"></div></div><span class="t-lbl-b ${tc}">${tl}</span></div>
+    </div>`;
+  }).join('');
+}
+
+function renderHomeRevs(){
+  let revs=[...BASE_REVS];
+  try{const lr=JSON.parse(localStorage.getItem('ts_revs')||'[]');revs=[...lr.slice(-3).reverse(),...revs]}catch(e){}
+  const el=document.getElementById('home-revs');if(!el)return;
+  el.innerHTML=revs.slice(0,6).map(r=>revCardHTML(r,true)).join('');
+}
+
+function revCardHTML(r,showBiz=true){
+  const clrs=['#0A2D4A','#1E3A5F','#7c3aed','#be185d','#1e40af','#9a3412','#065f46'];
+  const clr=clrs[(r.id||0)%clrs.length];
+  const init=(r.authorName||'?').split(' ').map(w=>w[0]).join('').slice(0,2).toUpperCase();
+  const mediaSect=r.mediaUrls&&r.mediaUrls.length?`<div class="rev-media">${r.mediaUrls.map(m=>m.type==='video'?`<div style="width:68px;height:68px;border-radius:8px;background:var(--navy);display:flex;align-items:center;justify-content:center;font-size:22px;cursor:pointer;color:#fff;border:1px solid var(--bdr)">▶</div>`:`<img class="rev-thumb" src="${m.url}" alt="">`).join('')}</div>`:'';
+  const replyHTML=r.reply?`<div class="biz-reply"><div class="biz-reply-hd"><span class="logo-star" style="width:12px;height:12px;display:inline-block;margin-right:4px"></span>${r.reply.author} replied · ${r.reply.date}</div>${r.reply.text}</div>`:'';
+  return`<div class="rev-card">
+    <div class="rev-top"><div class="rev-av" style="background:${clr}">${init}</div>
+      <div><div class="rev-name">${r.authorName}</div><div class="rev-meta">${r.authorCity}${showBiz&&r.businessName?` · Reviewed <strong>${r.businessName}</strong>`:''} · ${timeAgo(r.createdAt)}</div></div>
+    </div>
+    ${starRow(r.rating,15)}
+    <div class="rev-title">${r.title}</div>
+    <div class="rev-body">${r.body}</div>
+    ${mediaSect}${replyHTML}
+    <div class="rev-footer">
+      <span style="font-size:12px;color:var(--t3)">👍 ${r.helpful||0} found this helpful</span>
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+        ${r.verified?'<span class="v-tag">✓ Verified</span>':''}
+        <button class="helpful-btn" onclick="event.stopPropagation();this.textContent='👍 Helpful!';this.style.color='var(--g)';this.style.borderColor='var(--g)';this.disabled=true">Helpful?</button>
+      </div>
+    </div>
+  </div>`;
+}
+
+function filterBiz(btn,cat){
+  document.querySelectorAll('#biz-fbar .fb').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
+  renderBizGrid(cat==='all'?S.bizList:S.bizList.filter(b=>b.category.toLowerCase().includes(cat.toLowerCase())));
+}
+function sortBiz(v){const list=[...S.bizList];list.sort((a,b)=>v==='reviews'?b.reviewCount-a.reviewCount:b.rating-a.rating);renderBizGrid(list)}
+function filterToCategory(cat){nav('home');setTimeout(()=>{renderBizGrid(S.bizList.filter(b=>b.category.toLowerCase().includes(cat.split(' ')[0].toLowerCase())));document.getElementById('biz-anchor')?.scrollIntoView({behavior:'smooth'})},100)}
+function doSearch(q){
+  if(!q||!q.trim())return;
+  const m=BIZ.find(b=>b.name.toLowerCase().includes(q.toLowerCase())||b.category.toLowerCase().includes(q.toLowerCase()));
+  if(m)openBiz(m.id);else toast(`No results for "${q}" — try Paystack, GTBank, Jumia…`,'🔍');
+}
+
+/* ══════════════ PUBLIC BUSINESS PROFILE ══════════════ */
+function openBiz(id){
+  S.currentBizId=id;
+  const b=BIZ.find(x=>x.id===id);if(!b){toast('Business not found','⚠️');return}
+  const[tl]=trustInfo(b.rating);
+  let revs=BASE_REVS.filter(r=>r.businessId===id);
+  try{const lr=JSON.parse(localStorage.getItem('ts_revs')||'[]').filter(r=>r.businessId===id);revs=[...lr.reverse(),...revs]}catch(e){}
+  document.getElementById('profile-content').innerHTML=`
+    <div class="prof-hero"><div class="prof-inner">
+      <button class="back-btn" onclick="nav('home')">← Back to results</button>
+      <div class="prof-top">
+        <div class="prof-logo" style="background:${b.color}">${b.logo}</div>
+        <div style="flex:1;min-width:200px">
+          <div class="prof-name">${b.name}${b.verified?` <span style="font-size:12px;background:var(--g);color:#fff;padding:3px 11px;border-radius:20px;font-weight:700;vertical-align:middle">✓ Verified</span>`:''}</div>
+          <div class="prof-meta">${b.website} · ${b.category} · ${b.city}, Nigeria · Est. ${b.founded}</div>
+          <div class="prof-actions">
+            <button class="btn btn-primary btn-sm" onclick="goWR(${id})">★ Write a Review</button>
+            <button class="btn btn-ghost btn-sm" style="color:#fff;border-color:rgba(255,255,255,.3)" onclick="followBiz(this)">+ Follow</button>
+            <button class="btn btn-ghost btn-sm" style="color:#fff;border-color:rgba(255,255,255,.3)" onclick="shareBiz()">↗ Share</button>
+            ${!b.claimed?`<button class="btn btn-ghost btn-sm" style="color:var(--g);border-color:var(--g);background:rgba(0,182,122,.1)" onclick="openClaimModal(${id})">🛡 Claim This Profile</button>`:''}
+          </div>
+        </div>
+      </div>
+      <div class="prof-score">
+        <div class="score-big"><div class="big-n">${b.rating}</div>${starRow(b.rating,22)}<div class="big-badge">${tl}</div><div class="big-ct">${fmt(b.reviewCount)} total reviews</div></div>
+        <div class="score-bd">${b.breakdown.map((p,i)=>`<div class="bd-row"><span class="bd-lbl">${5-i}★</span><div class="bd-bar"><div class="bd-fill" style="width:${p}%"></div></div><span class="bd-pct">${p}%</span></div>`).join('')}</div>
+        <div class="info-cards">
+          <div class="ic"><div class="ic-l">Location</div><div class="ic-v">🇳🇬 ${b.city}</div></div>
+          <div class="ic"><div class="ic-l">Reply Rate</div><div class="ic-v">${b.responseRate||'—'}</div></div>
+          <div class="ic"><div class="ic-l">Response Time</div><div class="ic-v">${b.responseTime||'—'}</div></div>
+        </div>
+      </div>
+    </div></div>
+    <div class="prof-tabs"><div class="prof-tabs-inner">
+      <div class="ptab active" onclick="swProfTab(this,'tp-revs')">Reviews (${fmt(b.reviewCount)})</div>
+      <div class="ptab" onclick="swProfTab(this,'tp-about')">About</div>
+      <div class="ptab" onclick="swProfTab(this,'tp-contact')">Contact</div>
+    </div></div>
+    <div class="prof-content">
+      <div id="tp-revs" class="tab-panel active">
+        <div class="fbar">
+          <button class="fb active" onclick="filtProfRevs(this,'all')">All</button>
+          <button class="fb" onclick="filtProfRevs(this,5)">5 ★</button>
+          <button class="fb" onclick="filtProfRevs(this,4)">4 ★</button>
+          <button class="fb" onclick="filtProfRevs(this,3)">3 ★</button>
+          <button class="fb" onclick="filtProfRevs(this,'low')">1-2 ★</button>
+          <select class="fsort"><option>Most Recent</option><option>Most Helpful</option><option>Highest</option><option>Lowest</option></select>
+        </div>
+        <div class="rev-list" id="prof-revs">
+          ${revs.length?revs.map(r=>revCardHTML(r,false)).join(''):`<div class="empty-state"><div class="empty-icon">📝</div><div class="empty-title" style="font-size:16px">No reviews yet</div><p>Be the first to review ${b.name}</p><button class="btn btn-primary" style="margin-top:14px" onclick="goWR(${id})">Write a Review</button></div>`}
+        </div>
+      </div>
+      <div id="tp-about" class="tab-panel">
+        <div style="background:#fff;border:1px solid var(--bdr);border-radius:var(--rl);padding:24px;margin-bottom:14px">
+          <h3 style="font-size:17px;font-weight:700;margin-bottom:12px">About ${b.name}</h3>
+          <p style="font-size:15px;color:var(--t2);line-height:1.75">${b.about||b.description}</p>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px">
+          ${[['Founded',b.founded],['Employees',b.employees],['Category',b.category],['HQ',b.city+', Nigeria'],['Website','<a href="https://'+b.website+'" target="_blank" style="color:var(--g);font-weight:600">'+b.website+'</a>'],['Profile Status',b.claimed?'✓ Claimed':'Unclaimed']].map(([l,v])=>`<div class="ic"><div class="ic-l">${l}</div><div class="ic-v">${v}</div></div>`).join('')}
+        </div>
+      </div>
+      <div id="tp-contact" class="tab-panel">
+        <div style="background:#fff;border:1px solid var(--bdr);border-radius:var(--rl);padding:24px">
+          <h3 style="font-size:17px;font-weight:700;margin-bottom:18px">Contact Information</h3>
+          ${[['📍','Address',b.address],['📞','Phone',b.phone],['🌐','Website','<a href="https://'+b.website+'" target="_blank" style="color:var(--g);font-weight:600">'+b.website+'</a>']].map(([ic,lb,vl])=>`<div style="display:flex;gap:14px;padding:13px;background:var(--bg2);border-radius:9px;margin-bottom:9px"><span style="font-size:22px">${ic}</span><div><div style="font-size:11px;color:var(--t3);text-transform:uppercase;letter-spacing:.6px;font-weight:700;margin-bottom:3px">${lb}</div><div style="font-size:14px;font-weight:600">${vl}</div></div></div>`).join('')}
+        </div>
+      </div>
+    </div>`;
+  nav('profile');
+}
+
+function swProfTab(btn,id){
+  document.querySelectorAll('.prof-tabs-inner .ptab').forEach(t=>t.classList.remove('active'));btn.classList.add('active');
+  document.querySelectorAll('.tab-panel').forEach(p=>{p.classList.remove('active');p.classList.toggle('active',p.id===id)});
+}
+function filtProfRevs(btn,f){
+  document.querySelectorAll('#tp-revs .fb').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
+  let r=[...BASE_REVS.filter(x=>x.businessId===S.currentBizId)];
+  try{const lr=JSON.parse(localStorage.getItem('ts_revs')||'[]').filter(x=>x.businessId===S.currentBizId);r=[...lr,...r]}catch(e){}
+  const fr=f==='all'?r:f==='low'?r.filter(x=>x.rating<=2):r.filter(x=>x.rating===f);
+  const el=document.getElementById('prof-revs');
+  if(el)el.innerHTML=fr.length?fr.map(x=>revCardHTML(x,false)).join(''):`<div class="empty-state"><div class="empty-icon">🔍</div><p>No reviews for this filter.</p></div>`;
+}
+function followBiz(btn){if(!S.user){openAuth('signup');return}btn.textContent='✓ Following';btn.style.borderColor='var(--g)';btn.style.color='#00e5a0';toast('Following this business!')}
+function shareBiz(){if(navigator.clipboard)navigator.clipboard.writeText(location.href).then(()=>toast('Link copied! 🔗'));else toast('Copy the page URL to share','🔗')}
+
+/* ══════════════ CLAIM MODAL ══════════════ */
+function openClaimModal(bizId){
+  if(!S.user){openAuth('signup');return}
+  const b=BIZ.find(x=>x.id===bizId);if(!b)return;
+  claimIdDocs=[];
+  document.getElementById('claim-modal').innerHTML=buildClaimModal(b,bizId);
+  document.getElementById('claim-overlay').classList.add('open');
+  setClaimStep(1);
+}
+function closeClaim(){document.getElementById('claim-overlay').classList.remove('open')}
+
+function buildClaimModal(b,bizId){return`
+  <button class="modal-x" onclick="closeClaim()">✕</button>
+  <div class="modal-brand"><div class="mbstar"></div><div class="mb-name">Trust<span>Space</span></div></div>
+  <h2 style="font-size:22px;font-weight:800;letter-spacing:-.5px;margin-bottom:5px">Claim Your Business Profile</h2>
+  <p style="font-size:14px;color:var(--t2);margin-bottom:22px">Verifying <strong>${b.name}</strong> · ${b.city}</p>
+  <div class="claim-progress">
+    <div class="cp-step"><div class="cp-circle" id="cp1">1</div><div class="cp-label" id="cpl1">Your Info</div></div>
+    <div class="cp-line" id="cpl-1"></div>
+    <div class="cp-step"><div class="cp-circle" id="cp2">2</div><div class="cp-label" id="cpl2">Business Docs</div></div>
+    <div class="cp-line" id="cpl-2"></div>
+    <div class="cp-step"><div class="cp-circle" id="cp3">3</div><div class="cp-label" id="cpl3">ID Verification</div></div>
+    <div class="cp-line" id="cpl-3"></div>
+    <div class="cp-step"><div class="cp-circle" id="cp4">4</div><div class="cp-label" id="cpl4">Submit</div></div>
+  </div>
+  <div id="cs1" class="claim-step">
+    <div class="info-box">📋 You will need: Government-issued ID + CAC Certificate or BN Form</div>
+    <div class="form-row">
+      <div class="fg"><label class="fl">First Name <span class="req">*</span></label><input class="fi" id="cl-first" value="${S.user?S.user.name.split(' ')[0]:''}" placeholder="Emeka"></div>
+      <div class="fg"><label class="fl">Last Name <span class="req">*</span></label><input class="fi" id="cl-last" value="${S.user?S.user.name.split(' ').slice(1).join(' '):''}" placeholder="Okonkwo"></div>
+    </div>
+    <div class="fg"><label class="fl">Your Role at ${b.name} <span class="req">*</span></label><select class="fse" id="cl-role"><option>Owner</option><option>Director</option><option>CEO / MD</option><option>Authorized Representative</option><option>Marketing Manager</option></select></div>
+    <div class="fg"><label class="fl">Business Email <span class="req">*</span></label><input class="fi" id="cl-email" type="email" placeholder="contact@${b.website}" value="${S.user?S.user.email:''}"></div>
+    <div class="fg"><label class="fl">Business Phone <span class="req">*</span></label><input class="fi" id="cl-phone" type="tel" placeholder="+234 800 000 0000"></div>
+    <div style="display:flex;gap:12px;margin-top:4px"><button class="wr-next" style="max-width:280px" onclick="claimNext(1,${bizId})">Next: Business Documents →</button></div>
+  </div>
+  <div id="cs2" class="claim-step">
+    <div class="fg"><label class="fl">CAC Registration Number <span class="req">*</span></label><input class="fi" id="cl-cac" placeholder="RC 0000000 or BN 000000"></div>
+    <div class="fg"><label class="fl">Business Type <span class="req">*</span></label><select class="fse" id="cl-biz-type"><option>Limited Liability Company (Ltd)</option><option>Business Name (Sole Proprietorship)</option><option>Partnership</option><option>NGO / Non-profit</option><option>Public Limited Company (Plc)</option></select></div>
+    <div class="fg"><label class="fl">Upload CAC Certificate or BN Form <span class="req">*</span></label>
+      <div class="upload-id-box"><input type="file" id="cac-inp" accept="image/*,.pdf" onchange="handleCACDoc(this.files)"><div style="font-size:36px;margin-bottom:10px">📄</div><div style="font-weight:700;font-size:15px;margin-bottom:5px">Drop CAC document here</div><div style="font-size:13px;color:var(--t3)">PDF or image (JPG, PNG)</div></div>
+      <div id="cac-preview" style="margin-top:10px"></div>
+    </div>
+    <div style="display:flex;gap:12px;margin-top:4px"><button class="wr-prev" onclick="setClaimStep(1)">← Back</button><button class="wr-next" style="max-width:280px" onclick="claimNext(2,${bizId})">Next: ID Verification →</button></div>
+  </div>
+  <div id="cs3" class="claim-step">
+    <div class="warn-box">🔒 Your ID is encrypted and stored securely. Only used for verification, never shared publicly.</div>
+    <div class="fg"><label class="fl">ID Type <span class="req">*</span></label><select class="fse" id="cl-id-type"><option>National Identity Card (NIN)</option><option>International Passport</option><option>Driver's Licence</option><option>Voter's Card (PVC)</option></select></div>
+    <div class="fg"><label class="fl">ID Number <span class="req">*</span></label><input class="fi" id="cl-id-num" placeholder="e.g. 12345678901"></div>
+    <div class="fg"><label class="fl">Upload Government ID <span class="req">*</span> <span style="font-weight:400;color:var(--t3);font-size:12px">(front &amp; back)</span></label>
+      <div class="upload-id-box"><input type="file" id="id-inp" accept="image/*" multiple onchange="handleIDDocs(this.files)"><div style="font-size:36px;margin-bottom:10px">🪪</div><div style="font-weight:700;font-size:15px;margin-bottom:5px">Upload your government ID</div><div style="font-size:13px;color:var(--t3)">Clear photo of front and back · JPG or PNG</div></div>
+      <div class="id-preview" id="id-preview"></div>
+    </div>
+    <div class="fg"><label class="fl">Date of Birth <span class="req">*</span></label><input class="fi" id="cl-dob" type="date"></div>
+    <div style="display:flex;gap:12px;margin-top:4px"><button class="wr-prev" onclick="setClaimStep(2)">← Back</button><button class="wr-next" style="max-width:280px" onclick="claimNext(3,${bizId})">Next: Review &amp; Submit →</button></div>
+  </div>
+  <div id="cs4" class="claim-step">
+    <div class="info-box">⏱️ Our team reviews all claims within 48 hours. You'll receive an email at <strong id="cl-conf-email"></strong></div>
+    <div id="claim-summary" style="background:var(--bg2);border-radius:12px;padding:16px;margin-bottom:16px;display:flex;flex-direction:column;gap:9px;font-size:13px"></div>
+    <div class="fg"><label style="display:flex;align-items:flex-start;gap:10px;font-size:13px;cursor:pointer;line-height:1.55"><input type="checkbox" id="cl-agree" style="margin-top:3px;accent-color:var(--g);width:15px;height:15px;flex-shrink:0"> I confirm all information is accurate and I am authorised to claim this profile. I understand that false information may result in account suspension.</label></div>
+    <div style="display:flex;gap:12px;margin-top:4px"><button class="wr-prev" onclick="setClaimStep(3)">← Back</button><button class="wr-next" style="max-width:280px" onclick="submitClaim(${bizId})">Submit Claim →</button></div>
+  </div>`}
+
+function setClaimStep(s){
+  document.querySelectorAll('.claim-step').forEach((el,i)=>el.classList.toggle('active',i===s-1));
+  for(let i=1;i<=4;i++){
+    const c=document.getElementById(`cp${i}`);const l=document.getElementById(`cpl${i}`);const line=document.getElementById(`cpl-${i}`);
+    if(c){c.classList.toggle('done',i<s);c.classList.toggle('active',i===s);c.textContent=i<s?'✓':i}
+    if(l)l.classList.toggle('active',i===s);
+    if(line)line.classList.toggle('done',i<s);
+  }
+}
+
+const claimData={};
+function claimNext(step,bizId){
+  if(step===1){
+    const f=document.getElementById('cl-first')?.value;const e=document.getElementById('cl-email')?.value;const p=document.getElementById('cl-phone')?.value;
+    if(!f||!e||!p){toast('Please fill all required fields','⚠️');return}
+    claimData.firstName=f;claimData.lastName=document.getElementById('cl-last')?.value;claimData.role=document.getElementById('cl-role')?.value;claimData.email=e;claimData.phone=p;
+  }
+  if(step===2){
+    const cac=document.getElementById('cl-cac')?.value;
+    if(!cac){toast('Please enter CAC registration number','⚠️');return}
+    claimData.cac=cac;claimData.bizType=document.getElementById('cl-biz-type')?.value;
+  }
+  if(step===3){
+    const idNum=document.getElementById('cl-id-num')?.value;const dob=document.getElementById('cl-dob')?.value;
+    if(!idNum||!dob||claimIdDocs.length<1){toast('Please upload your ID and fill all fields','⚠️');return}
+    claimData.idType=document.getElementById('cl-id-type')?.value;claimData.idNumber=idNum;claimData.dob=dob;
+    const ce=document.getElementById('cl-conf-email');if(ce)ce.textContent=claimData.email;
+    const sum=document.getElementById('claim-summary');
+    if(sum)sum.innerHTML=[['👤 Name',claimData.firstName+' '+claimData.lastName],['🏢 Role',claimData.role],['📧 Email',claimData.email],['📞 Phone',claimData.phone],['📄 CAC',claimData.cac],['🪪 ID Type',claimData.idType],['📅 DOB',claimData.dob],['📸 ID Docs',claimIdDocs.length+' file(s) uploaded']].map(([l,v])=>`<div style="display:flex;gap:10px"><span style="color:var(--t3);min-width:110px;font-weight:500">${l}</span><span style="font-weight:700">${v}</span></div>`).join('');
+  }
+  setClaimStep(step+1);
+}
+
+function handleIDDocs(files){
+  Array.from(files).slice(0,2).forEach(f=>{
+    const r=new FileReader();r.onload=e=>{claimIdDocs.push(e.target.result);const el=document.getElementById('id-preview');if(el)el.innerHTML=claimIdDocs.map((d,i)=>`<div class="id-pi"><img src="${d}" alt="ID"><button class="del" onclick="claimIdDocs.splice(${i},1);handleIDDocs([])">✕</button></div>`).join('')};r.readAsDataURL(f);
+  });
+}
+function handleCACDoc(files){
+  if(!files[0])return;
+  const f=files[0];
+  if(f.type.startsWith('image/')){const r=new FileReader();r.onload=e=>{claimData.cacDoc=e.target.result;const el=document.getElementById('cac-preview');if(el)el.innerHTML=`<div class="id-pi"><img src="${e.target.result}" alt="CAC"></div>`};r.readAsDataURL(f)}
+  else{claimData.cacDoc='pdf';const el=document.getElementById('cac-preview');if(el)el.innerHTML=`<span style="font-size:13px;font-weight:600;color:var(--g)">📄 ${f.name} uploaded</span>`}
+}
+
+function submitClaim(bizId){
+  if(!document.getElementById('cl-agree')?.checked){toast('Please confirm the declaration','⚠️');return}
+  const claim={id:'CLM-'+Date.now(),bizId,status:'pending',submittedBy:S.user?.name,email:claimData.email,role:claimData.role,cac:claimData.cac,idType:claimData.idType,idDocs:claimIdDocs,submittedAt:new Date().toISOString()};
+  let claims=[];try{claims=JSON.parse(localStorage.getItem('ts_claims')||'[]')}catch(e){}
+  claims.push(claim);try{localStorage.setItem('ts_claims',JSON.stringify(claims))}catch(e){}
+  closeClaim();toast('Claim submitted! We\'ll review within 48 hours 📧');
+}
+
+/* ══════════════ WRITE REVIEW ══════════════ */
+function goWR(bizId){
+  if(!S.user){openAuth('signup');return}
+  WR.step=0;WR.stars=0;WR.title='';WR.body='';WR.media=[];WR.selBiz=null;mediaStore=[];
+  wrGoStep(0);
+  if(bizId!=null){const b=BIZ.find(x=>x.id===bizId);if(b){WR.selBiz=b;setTimeout(()=>wrPreSelect(b),80)}}
+  nav('write');
+}
+function wrPreSelect(b){
+  const el=document.getElementById('wr-biz-results');const sel=document.getElementById('wr-biz-sel');
+  if(el)el.innerHTML=wrBizCard(b,true);
+  if(sel){sel.style.display='flex';sel.style.alignItems='center';sel.style.gap='12px';sel.innerHTML=`<div style="width:42px;height:42px;border-radius:9px;background:${b.color};display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#fff">${b.logo}</div><div><div style="font-weight:700;font-size:15px">${b.name}</div><div style="font-size:13px;color:var(--t3)">${b.category}</div></div><span style="margin-left:auto;color:var(--g);font-weight:700;font-size:18px">✓</span>`}
+  const nx=document.getElementById('s1-next');if(nx)nx.disabled=false;
+}
+function wrGoStep(s){
+  WR.step=s;
+  const pct=Math.round((s+1)/5*100);
+  document.getElementById('wr-bar').style.width=pct+'%';
+  document.getElementById('wr-lbl').textContent=`Step ${s+1} of 5 — ${STEPS[s]}`;
+  document.getElementById('wr-num').textContent=`${s+1}/5`;
+  document.getElementById('wr-slider').style.transform=`translateX(-${s*100}%)`;
+  const dots=document.getElementById('wr-dots');
+  if(dots)dots.innerHTML=STEPS.map((_,i)=>`<div class="step-dot${i===s?' active':i<s?' done':''}"></div>`).join('');
+  if(s===4)buildConf();
+}
+function wrNext(){wrGoStep(WR.step+1)}
+function wrPrev(){WR.step>0?wrGoStep(WR.step-1):nav('home')}
+function wrBack(){WR.step===0?nav('home'):wrGoStep(WR.step-1)}
+function wrBizSearch(q){
+  const el=document.getElementById('wr-biz-results');if(!el)return;
+  if(!q.trim()){el.innerHTML='';return}
+  const hits=BIZ.filter(b=>b.name.toLowerCase().includes(q.toLowerCase())).slice(0,5);
+  el.innerHTML=hits.length?hits.map(b=>wrBizCard(b,WR.selBiz&&WR.selBiz.id===b.id)).join(''):'<div style="text-align:center;padding:20px;color:var(--t3);font-size:14px">No businesses found.</div>';
+}
+function wrBizCard(b,sel){return`<div class="biz-result${sel?' sel':''}" onclick="wrSelectBiz(${b.id})"><div class="biz-result-logo" style="background:${b.color}">${b.logo}</div><div style="flex:1;min-width:0"><div class="biz-result-name">${b.name}</div><div class="biz-result-cat">${b.category} · ${b.city}</div></div><div class="biz-result-check">✓</div></div>`}
+function wrSelectBiz(id){const b=BIZ.find(x=>x.id===id);if(!b)return;WR.selBiz=b;wrPreSelect(b)}
+function wrSetStars(n){
+  WR.stars=n;
+  document.querySelectorAll('#star-picker .ts-star').forEach((s,i)=>s.classList.toggle('e',i>=n));
+  const fb=document.getElementById('rating-fb');if(fb){fb.textContent=R_MSGS[n];fb.className=`rating-fb show r${n}`}
+  const nx=document.getElementById('s2-next');if(nx)nx.disabled=false;
+}
+function wrBodyInput(el){WR.body=el.value;const cc=document.getElementById('char-ct');const len=el.value.length;if(cc){cc.textContent=len<80?`${len} / 80 minimum`:`${len} characters ✓`;cc.className=len>=80?'char-ct ok':len>40?'char-ct':'char-ct'}chkS3()}
+function chkS3(){const t=document.getElementById('wr-title-inp')?.value||'';WR.title=t;const nx=document.getElementById('s3-next');if(nx)nx.disabled=!(t.trim()&&WR.body.length>=80)}
+function handleFiles(files){
+  const arr=Array.from(files);
+  const imgs=arr.filter(f=>f.type.startsWith('image/'));const vids=arr.filter(f=>f.type.startsWith('video/'));
+  const ci=mediaStore.filter(m=>m.type==='image').length;const cv=mediaStore.filter(m=>m.type==='video').length;
+  imgs.slice(0,6-ci).forEach(f=>{const r=new FileReader();r.onload=e=>{mediaStore.push({type:'image',url:e.target.result});renderMediaPreview()};r.readAsDataURL(f)});
+  vids.slice(0,2-cv).forEach(f=>{if(f.size>52428800){toast('Video too large (max 50MB)','⚠️');return}mediaStore.push({type:'video',url:URL.createObjectURL(f)});renderMediaPreview()});
+  if(imgs.length>6-ci||vids.length>2-cv)toast('Max: 6 photos + 2 videos','ℹ️');
+}
+function renderMediaPreview(){
+  const el=document.getElementById('upload-preview');if(!el)return;
+  el.innerHTML=mediaStore.map((m,i)=>`<div class="upload-item">${m.type==='image'?`<img src="${m.url}" alt="">`:`<video src="${m.url}" muted></video>`}<button class="del" onclick="mediaStore.splice(${i},1);renderMediaPreview()">✕</button><span class="type-pill">${m.type==='image'?'📷':'🎬'}</span></div>`).join('');
+}
+function buildConf(){
+  const b=WR.selBiz;
+  const cb=document.getElementById('conf-biz');if(cb&&b)cb.innerHTML=`<div style="width:40px;height:40px;border-radius:9px;background:${b.color};display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#fff">${b.logo}</div><div><div style="font-weight:700;font-size:15px">${b.name}</div><div style="font-size:13px;color:var(--t3)">${b.category}</div></div>`;
+  const cs=document.getElementById('conf-stars');if(cs)cs.innerHTML=starsHTML(WR.stars,18);
+  const cl=document.getElementById('conf-rl');if(cl)cl.textContent=`${WR.stars}/5 — ${R_LABELS[WR.stars]||''}`;
+  const ct=document.getElementById('conf-title');if(ct)ct.textContent=WR.title;
+  const cb2=document.getElementById('conf-body');if(cb2)cb2.textContent=WR.body;
+  const cmc=document.getElementById('conf-media-card');const cm=document.getElementById('conf-media');
+  if(mediaStore.length&&cmc&&cm){cmc.style.display='block';cm.innerHTML=mediaStore.map(m=>m.type==='image'?`<div class="upload-item"><img src="${m.url}" alt=""></div>`:`<div class="upload-item"><video src="${m.url}" muted></video><span class="type-pill">🎬</span></div>`).join('')}else if(cmc)cmc.style.display='none';
+}
+function chkTerms(){const b=document.getElementById('submit-btn');if(b)b.disabled=!document.getElementById('wr-terms')?.checked}
+function submitReview(){
+  if(!S.user){openAuth('login');return}
+  if(!WR.selBiz||!WR.stars||!WR.title||WR.body.length<80){toast('Please complete all required fields','⚠️');return}
+  const rev={id:Date.now(),businessId:WR.selBiz.id,businessName:WR.selBiz.name,authorName:S.user.name.split(' ')[0]+' '+(S.user.name.split(' ').pop()||'')[0]+'.',authorCity:S.user.state||'Nigeria',rating:WR.stars,title:WR.title,body:WR.body,helpful:0,verified:true,createdAt:new Date().toISOString(),mediaUrls:mediaStore.map(m=>({type:m.type,url:m.url})),reply:null};
+  let revs=[];try{revs=JSON.parse(localStorage.getItem('ts_revs')||'[]')}catch(e){}
+  revs.push(rev);try{localStorage.setItem('ts_revs',JSON.stringify(revs))}catch(e){}
+  S.user.reviewCount=(S.user.reviewCount||0)+1;saveSess(S.user,S.token);
+  toast('Review published! Thank you 🎉');mediaStore=[];
+  setTimeout(()=>openBiz(WR.selBiz.id),700);
+}
+
+/* ══════════════ USER PROFILE ══════════════ */
+function renderUser(){
+  const u=S.user;if(!u){openAuth('login');return}
+  let lr=[];try{lr=JSON.parse(localStorage.getItem('ts_revs')||'[]').filter(r=>r.authorName.startsWith(u.name.split(' ')[0])).reverse()}catch(e){}
+  const init=u.name.split(' ').map(w=>w[0]).join('').slice(0,2).toUpperCase();
+  const avgRating=lr.length?Math.round(lr.reduce((s,r)=>s+r.rating,0)/lr.length*10)/10:0;
+  const trustScore=Math.min(100,Math.round((lr.length*10)+(avgRating*8)));
+  document.getElementById('user-content').innerHTML=`
+    <div class="user-page">
+      <div class="user-cover"><div class="user-av-wrap"><div class="user-av" style="background:${u.avatarColor||'#0A2D4A'}">${init}</div></div></div>
+      <div class="user-info-bar">
+        <div>
+          <div class="user-name">${u.name}</div>
+          <div class="user-meta">🇳🇬 ${u.state} · Member since ${new Date(u.joinedAt||Date.now()).toLocaleDateString('en-NG',{month:'long',year:'numeric'})} · ${u.accountType==='business'?'Business Account':'Consumer'}</div>
+          <div class="user-stats">
+            <div class="u-stat"><div class="n">${lr.length}</div><div class="l">Reviews</div></div>
+            <div class="u-stat"><div class="n">${lr.reduce((s,r)=>s+(r.helpful||0),0)}</div><div class="l">Helpful votes</div></div>
+            <div class="u-stat"><div class="n">${avgRating||'—'}</div><div class="l">Avg Rating</div></div>
+          </div>
+        </div>
+        <div style="display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap">
+          <div class="trust-score-ring"><div class="trust-score-num">${trustScore}</div><div class="trust-score-lbl">Trust Score</div></div>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <button class="btn btn-ghost btn-sm" onclick="nav('settings')">⚙️ Edit Profile</button>
+            ${u.accountType==='business'?`<button class="btn btn-primary btn-sm" onclick="nav('dash')">📊 Dashboard</button>`:''}
+          </div>
+        </div>
+      </div>
+      <div class="user-tabs">
+        <div class="utab active" onclick="swUT(this,'ut-r')">My Reviews (${lr.length})</div>
+        <div class="utab" onclick="swUT(this,'ut-act')">Activity</div>
+        <div class="utab" onclick="swUT(this,'ut-fol')">Following</div>
+        <div class="utab" onclick="swUT(this,'ut-acc')">Account</div>
+      </div>
+      <div id="ut-r" class="ut-panel active">
+        ${lr.length?`<div class="rev-list">${lr.map(r=>revCardHTML(r,true)).join('')}</div>`:`<div class="empty-state"><div class="empty-icon">✍️</div><div class="empty-title">No reviews yet</div><p>Share your experience with Nigerian businesses</p><button class="btn btn-primary" style="margin-top:14px" onclick="nav('write')">Write Your First Review</button></div>`}
+      </div>
+      <div id="ut-act" class="ut-panel">
+        ${lr.slice(0,8).map(r=>`<div class="activity-item"><div class="activity-icon" style="background:var(--gl)">⭐</div><div><div class="activity-text">You reviewed <strong>${r.businessName}</strong> — ${R_LABELS[r.rating]||r.rating+'★'}</div><div class="activity-time">${timeAgo(r.createdAt)}</div></div></div>`).join('')||'<div class="empty-state"><div class="empty-icon">📋</div><div class="empty-title">No activity yet</div><p>Start reviewing to see your activity feed</p></div>'}
+      </div>
+      <div id="ut-fol" class="ut-panel"><div class="empty-state"><div class="empty-icon">🔔</div><div class="empty-title">Not following anyone yet</div><p>Follow businesses to get notified of new reviews</p></div></div>
+      <div id="ut-acc" class="ut-panel">
+        <div class="s-section" style="max-width:520px">
+          <div class="s-section-title">Personal Information</div>
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:18px">
+            <div style="width:68px;height:68px;border-radius:50%;background:${u.avatarColor||'#0A2D4A'};display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;color:#fff;flex-shrink:0">${init}</div>
+            <button class="btn btn-ghost btn-sm" onclick="toast('Photo upload coming soon!','📷')">Change Photo</button>
+          </div>
+          <div class="form-row"><div class="fg"><label class="fl">First Name</label><input class="fi" id="ed-first" value="${u.name.split(' ')[0]}"></div><div class="fg"><label class="fl">Last Name</label><input class="fi" id="ed-last" value="${u.name.split(' ').slice(1).join(' ')}"></div></div>
+          <div class="fg"><label class="fl">Email</label><input class="fi" value="${u.email}" readonly style="background:var(--bg2);color:var(--t3)"></div>
+          <div class="fg"><label class="fl">State</label><select class="fse" id="ed-state">${['Lagos','Abuja (FCT)','Rivers','Kano','Oyo','Anambra','Delta','Enugu','Kaduna','Ondo'].map(x=>`<option${x===u.state?' selected':''}>${x}</option>`).join('')}</select></div>
+          <button class="btn btn-primary" onclick="saveUserProfile()">Save Changes</button>
+        </div>
+      </div>
+    </div>`;
+}
+function swUT(btn,id){document.querySelectorAll('.utab').forEach(t=>t.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.ut-panel').forEach(p=>{p.classList.remove('active');p.classList.toggle('active',p.id===id)})}
+function saveUserProfile(){
+  if(!S.user)return;
+  const f=document.getElementById('ed-first')?.value||'';const l=document.getElementById('ed-last')?.value||'';
+  S.user.name=[f,l].filter(Boolean).join(' ')||S.user.name;S.user.state=document.getElementById('ed-state')?.value||S.user.state;
+  saveSess(S.user,S.token);updateNav();toast('Profile saved ✓');
+}
+
+/* ══════════════ BUSINESS DASHBOARD ══════════════ */
+const CHART_DATA=[42,58,71,65,89,95,78,103,118,132,148,165];
+function renderDash(){
+  const u=S.user;const main=document.getElementById('dash-main');if(!main)return;
+  main.innerHTML=`
+    <div id="dp-overview" class="dash-panel active">
+      <div class="dash-head"><div><div class="dash-title">Welcome back${u?', '+u.name.split(' ')[0]:''}! 👋</div><div class="dash-sub">Your business performance overview</div></div><button class="btn btn-primary btn-sm" onclick="toast('Downloading…','📊')">📥 Download Report</button></div>
+      <div class="stats-grid">
+        <div class="stat-card green"><div class="stat-lbl">Total Reviews</div><div class="stat-val">1,248</div><div class="stat-chg up">↑ 12% vs last month</div></div>
+        <div class="stat-card blue"><div class="stat-lbl">TrustScore</div><div class="stat-val">4.3 ★</div><div class="stat-chg up">↑ 0.2 pts</div></div>
+        <div class="stat-card amber"><div class="stat-lbl">Profile Views</div><div class="stat-val">28,400</div><div class="stat-chg up">↑ 8% this week</div></div>
+        <div class="stat-card purple"><div class="stat-lbl">Reply Rate</div><div class="stat-val">82%</div><div class="stat-chg up">↑ from 79%</div></div>
+        <div class="stat-card green"><div class="stat-lbl">New Reviews (30d)</div><div class="stat-val">148</div><div class="stat-chg up">↑ 24%</div></div>
+        <div class="stat-card blue"><div class="stat-lbl">5-Star Reviews</div><div class="stat-val">42%</div><div class="stat-chg up">↑ 5%</div></div>
+      </div>
+      <div class="chart-wrap"><div class="chart-title">Reviews per Month 2025 <span style="font-size:13px;font-weight:400;color:var(--t3)">Last 12 months</span></div><div class="mini-chart" id="main-chart"></div><div class="mc-labels" id="main-chart-lbl"></div></div>
+      <div class="dash-grid">
+        <div class="dash-card"><div class="dash-card-title">Recent Reviews <span style="font-size:12px;font-weight:400;color:var(--t3)">${BASE_REVS.filter(r=>!r.reply).length} unanswered</span></div>
+          ${BASE_REVS.slice(0,4).map(r=>`<div class="mini-rev"><div class="mini-rev-head"><span class="mini-auth">${r.authorName} ${starRow(r.rating,11)}</span><span class="mini-date">${timeAgo(r.createdAt)}</span></div><div class="mini-title">${r.title}</div>${r.reply?`<div style="font-size:12px;color:var(--g);margin-top:4px;font-weight:600">✓ Replied</div>`:`<button class="resp-btn" onclick="showDash(document.querySelector('.sb-item:nth-child(3)'),'reviews')">Reply to this review</button>`}</div>`).join('')}
+        </div>
+        <div>
+          <div class="dash-card" style="margin-bottom:14px"><div class="dash-card-title">Rating Breakdown</div>${[5,4,3,2,1].map((n,i)=>{const p=[42,28,16,8,6][i];return`<div class="bd-row"><span class="bd-lbl">${n}★</span><div class="bd-bar"><div class="bd-fill" style="width:${p}%"></div></div><span class="bd-pct">${p}%</span></div>`}).join('')}</div>
+          <div class="dash-card"><div class="dash-card-title">Quick Actions</div>
+            <button class="btn btn-primary" style="width:100%;margin-bottom:10px;justify-content:center" onclick="showDashById('invite')">📧 Invite Customers</button>
+            <button class="btn btn-ghost" style="width:100%;margin-bottom:10px;justify-content:center" onclick="showDashById('widget')">🔧 Get Review Widget</button>
+            <button class="btn btn-ghost" style="width:100%;justify-content:center" onclick="showDashById('ai')">🤖 Run AI Analysis</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="dp-reviews" class="dash-panel">
+      <div class="dash-head"><div><div class="dash-title">Review Management</div><div class="dash-sub">Reply to reviews, flag fakes, manage feedback</div></div></div>
+      <div class="fbar" style="margin-bottom:18px"><button class="fb active" onclick="this.parentNode.querySelectorAll('.fb').forEach(b=>b.classList.remove('active'));this.classList.add('active')">All</button><button class="fb" onclick="this.parentNode.querySelectorAll('.fb').forEach(b=>b.classList.remove('active'));this.classList.add('active')">Unanswered</button><button class="fb" onclick="this.parentNode.querySelectorAll('.fb').forEach(b=>b.classList.remove('active'));this.classList.add('active')">5 ★</button><button class="fb" onclick="this.parentNode.querySelectorAll('.fb').forEach(b=>b.classList.remove('active'));this.classList.add('active')">1-2 ★</button><select class="fsort"><option>Most Recent</option><option>Most Helpful</option><option>Lowest Rating</option></select></div>
+      <div class="dash-card" style="padding:0">
+        ${BASE_REVS.map(r=>`<div style="padding:16px;border-bottom:1px solid var(--bdr)"><div style="display:flex;align-items:flex-start;gap:12px;margin-bottom:10px"><div><div style="font-weight:700;font-size:14px">${r.authorName} <span style="color:var(--t3);font-weight:400;font-size:12px">· ${r.authorCity} · ${timeAgo(r.createdAt)}</span></div><div style="margin:4px 0">${starRow(r.rating,13)}</div><div style="font-weight:700;font-size:14px;margin-bottom:4px">${r.title}</div><div style="font-size:14px;color:var(--t2);line-height:1.65">${r.body}</div>${r.reply?`<div class="biz-reply"><div class="biz-reply-hd">Your reply · ${r.reply.date}</div>${r.reply.text}</div>`:''}</div></div><div style="display:flex;gap:8px;flex-wrap:wrap">${r.reply?`<button class="btn btn-ghost btn-sm" onclick="toast('Reply editing coming soon','✏️')">✏️ Edit Reply</button>`:`<button class="resp-btn" onclick="tglReplyBox('rb-${r.id}',this)">💬 Reply Publicly</button>`}<button class="btn btn-ghost btn-sm" onclick="toast('Review flagged','🚩')">🚩 Flag</button><button class="btn btn-ghost btn-sm" onclick="toast('Shared!','🔗')">🔗 Share</button></div><div class="reply-box" id="rb-${r.id}"><textarea placeholder="Write a professional reply to ${r.authorName}…" style="margin-bottom:10px"></textarea><div style="display:flex;gap:8px"><button class="btn btn-primary btn-sm" onclick="submitReply('rb-${r.id}','${r.authorName}')">Post Reply</button><button class="btn btn-ghost btn-sm" onclick="tglReplyBox('rb-${r.id}',null)">Cancel</button></div></div></div>`).join('')}
+      </div>
+    </div>
+
+    <div id="dp-analytics" class="dash-panel">
+      <div class="dash-head"><div><div class="dash-title">Analytics</div><div class="dash-sub">Deep-dive into your review performance</div></div></div>
+      <div class="stats-grid"><div class="stat-card green"><div class="stat-lbl">This Month</div><div class="stat-val">148</div><div class="stat-chg up">↑ 24%</div></div><div class="stat-card blue"><div class="stat-lbl">Avg Rating</div><div class="stat-val">4.3</div><div class="stat-chg up">↑ trending</div></div><div class="stat-card amber"><div class="stat-lbl">Profile Clicks</div><div class="stat-val">5,840</div><div class="stat-chg up">↑ 15%</div></div><div class="stat-card purple"><div class="stat-lbl">Click-to-Review</div><div class="stat-val">3.2%</div><div class="stat-chg up">↑ 0.4%</div></div></div>
+      <div class="chart-wrap" style="margin-bottom:16px"><div class="chart-title">Monthly Review Volume</div><div class="mini-chart" id="analytics-chart"></div><div class="mc-labels" id="analytics-lbl"></div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+        <div class="dash-card"><div class="dash-card-title">Top States Reviewing You</div>${[['Lagos',38],['Abuja',22],['Rivers',14],['Kano',9],['Oyo',7],['Others',10]].map(([s,p])=>`<div class="bd-row"><span style="font-size:13px;color:var(--t2);width:80px;flex-shrink:0;font-weight:500">${s}</span><div class="bd-bar"><div class="bd-fill" style="width:${p}%"></div></div><span class="bd-pct">${p}%</span></div>`).join('')}</div>
+        <div class="dash-card"><div class="dash-card-title">Sentiment Topics</div>${[['Customer Service',82,'up'],['Product Quality',88,'up'],['Delivery Speed',76,'up'],['Pricing',64,'dn'],['App Experience',45,'dn']].map(([t,s,d])=>`<div class="bd-row"><span style="font-size:13px;color:var(--t2);width:130px;flex-shrink:0;font-weight:500">${t}</span><div class="bd-bar"><div class="bd-fill" style="width:${s}%"></div></div><span style="font-size:12px;font-weight:600;min-width:38px;text-align:right" class="${d}">${s}%</span></div>`).join('')}</div>
+      </div>
+    </div>
+
+    <div id="dp-ai" class="dash-panel">
+      <div class="dash-head"><div><div class="dash-title">AI Business Analysis</div><div class="dash-sub">Powered by TrustSpace Intelligence — Updated daily</div></div></div>
+      <div class="ai-card">
+        <div class="ai-badge"><span class="ai-pulse"></span>AI Analysis Active</div>
+        <div class="ai-title">Your Business Health Summary</div>
+        <div class="ai-content">Based on 1,248 customer reviews across 36 Nigerian states, here is your current business health analysis and actionable recommendations to improve your TrustScore and market position.</div>
+        <div class="ai-insights">
+          <div class="ai-insight"><div class="ai-insight-icon">💚</div><div class="ai-insight-title">Strength: Customer Satisfaction</div><div class="ai-insight-text">Your 5-star review rate (42%) is 18% above the industry average. Customers consistently praise your response speed and product quality. Leverage this in your marketing materials — it's your biggest competitive advantage.</div></div>
+          <div class="ai-insight"><div class="ai-insight-icon">⚠️</div><div class="ai-insight-title">Opportunity: Reply Rate</div><div class="ai-insight-text">Your reply rate (82%) is good but competitors average 91%. Unanswered reviews lose trust — 67% of potential customers read business replies before deciding. Target 95%+ reply rate within 30 days.</div></div>
+          <div class="ai-insight"><div class="ai-insight-icon">📉</div><div class="ai-insight-title">Watch: Pricing Sentiment</div><div class="ai-insight-text">64% of reviews mentioning pricing are neutral-to-negative. 23 reviews in the last 90 days mentioned "expensive" or "value for money". Consider clarifying your value proposition in your profile description.</div></div>
+          <div class="ai-insight"><div class="ai-insight-icon">🚀</div><div class="ai-insight-title">Action: Review Volume</div><div class="ai-insight-text">Businesses with 2,000+ reviews see 3.2x more profile clicks. You're at 1,248. Use the invite tool to accelerate — at current rate you'll reach 2,000 in 6 months, but the invite tool could cut this to 3 months.</div></div>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px">
+        <div class="dash-card"><div class="dash-card-title">Keyword Analysis — Customer Mentions</div><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px">${[['fast delivery',88,'var(--g)'],['good quality',76,'var(--g)'],['professional',71,'var(--g)'],['reliable',65,'var(--g)'],['expensive',34,'var(--red)'],['slow',28,'var(--red)'],['confusing app',22,'var(--amber)']].map(([kw,freq,clr])=>`<span style="background:var(--bg3);border:1px solid var(--bdr);padding:6px 12px;border-radius:20px;font-size:12px;font-weight:600;color:${clr};display:flex;align-items:center;gap:5px">${kw} <span style="font-size:11px;font-weight:700;background:${clr};color:#fff;padding:1px 6px;border-radius:10px">${freq}</span></span>`).join('')}</div></div>
+        <div class="dash-card"><div class="dash-card-title">Predicted Score in 30 Days</div><div style="text-align:center;padding:16px 0"><div style="font-size:52px;font-weight:900;color:var(--g);letter-spacing:-2px">4.5</div><div style="font-size:14px;color:var(--t2);margin:6px 0">Predicted if reply rate reaches 95%</div><div style="font-size:13px;color:var(--t3)">Current: 4.3 · Industry avg: 4.1</div><div style="margin-top:16px;padding:12px;background:var(--gl);border-radius:10px;font-size:13px;color:var(--gd);font-weight:600">🎯 On track to become #1 in your category in Lagos</div></div></div>
+      </div>
+    </div>
+
+    <div id="dp-competitors" class="dash-panel">
+      <div class="dash-head"><div><div class="dash-title">Competitor Benchmarking</div><div class="dash-sub">See how you compare to similar businesses in your category</div></div></div>
+      <div class="dash-card" style="margin-bottom:16px">
+        <div class="dash-card-title">Your Position in Category</div>
+        ${[{r:1,name:'Your Business',score:4.3,reviews:'1,248',ch:'+0.2',you:true},{r:2,name:'Competitor A',score:4.1,reviews:'2,840',ch:'-0.1',you:false},{r:3,name:'Competitor B',score:4.0,reviews:'956',ch:'+0.3',you:false},{r:4,name:'Competitor C',score:3.8,reviews:'3,100',ch:'-0.2',you:false},{r:5,name:'Competitor D',score:3.6,reviews:'580',ch:'+0.1',you:false}].map(c=>`<div class="competitor-row"><div class="comp-rank ${c.r===1?'first':''}">${c.r}</div><div style="flex:1"><div class="comp-name">${c.name}${c.you?` <span style="background:var(--gl);color:var(--gd);font-size:11px;padding:2px 8px;border-radius:20px;font-weight:700">YOU</span>`:''}</div><div style="font-size:12px;color:var(--t3)">${c.reviews} reviews</div></div><div class="comp-score">${c.score} ★</div><div class="comp-diff ${parseFloat(c.ch)>0?'better':'worse'}">${c.ch}</div></div>`).join('')}
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+        <div class="dash-card"><div class="dash-card-title">Response Rate Comparison</div>${[['Your Business',82,'var(--g)',true],['Category Average',74,'var(--t3)',false],['Category Leader',94,'var(--blue)',false]].map(([n,v,c,y])=>`<div class="bd-row"><span style="font-size:13px;min-width:130px;font-weight:${y?700:400}">${n}</span><div class="bd-bar"><div class="bd-fill" style="width:${v}%;background:${c}"></div></div><span style="font-size:12px;font-weight:700;min-width:38px;text-align:right;color:${c}">${v}%</span></div>`).join('')}</div>
+        <div class="dash-card"><div class="dash-card-title">AI Competitive Tips</div><div style="display:flex;flex-direction:column;gap:10px"><div style="font-size:13px;color:var(--t2);line-height:1.6;padding:10px;background:var(--gl);border-radius:8px;border-left:3px solid var(--g)">💡 You're ranked <strong>#1</strong> in response time. Use "Fastest-responding in category" in your marketing.</div><div style="font-size:13px;color:var(--t2);line-height:1.6;padding:10px;background:var(--bg3);border-radius:8px;border-left:3px solid var(--amber)">⚡ Competitor A gained 400 reviews last month. Activate the invite tool to stay ahead.</div><div style="font-size:13px;color:var(--t2);line-height:1.6;padding:10px;background:var(--bg3);border-radius:8px;border-left:3px solid var(--blue)">📊 4 competitors are below you. Maintain with consistent engagement.</div></div></div>
+      </div>
+    </div>
+
+    <div id="dp-bizprof" class="dash-panel">
+      <div class="dash-head"><div><div class="dash-title">Business Profile</div><div class="dash-sub">This is what customers see on your public TrustSpace profile</div></div></div>
+      <div class="dash-card" style="max-width:680px">
+        <div class="fg"><label class="fl">Business Name</label><input class="fi" id="bp-name" value="${u?u.name.replace(/ /g,'')+'Ltd':'Your Business'}"></div>
+        <div class="form-row"><div class="fg"><label class="fl">Category</label><select class="fse">${CATS.map(c=>`<option>${c.name}</option>`).join('')}</select></div><div class="fg"><label class="fl">City</label><select class="fse"><option>Lagos</option><option>Abuja</option><option>Port Harcourt</option><option>Kano</option><option>Ibadan</option></select></div></div>
+        <div class="fg"><label class="fl">Website</label><input class="fi" placeholder="https://yourbusiness.com"></div>
+        <div class="fg"><label class="fl">Phone Number</label><input class="fi" placeholder="+234 800 000 0000"></div>
+        <div class="fg"><label class="fl">Business Address</label><input class="fi" placeholder="Street, City, State"></div>
+        <div class="fg"><label class="fl">Business Description</label><textarea class="fta" placeholder="Describe your business — what you do, who you serve, what makes you different…"></textarea></div>
+        <div class="fg"><label class="fl">Year Founded</label><input class="fi" type="number" placeholder="e.g. 2018" style="max-width:200px"></div>
+        <button class="btn btn-primary" onclick="toast('Business profile saved ✓')">Save Profile</button>
+      </div>
+    </div>
+
+    <div id="dp-verification" class="dash-panel">
+      <div class="dash-head"><div><div class="dash-title">Verification Status</div><div class="dash-sub">Your profile verification and trust badge</div></div></div>
+      <div class="dash-card" style="max-width:600px">
+        <div class="vs vs-pending" style="margin-bottom:20px"><span style="font-size:20px">⏳</span><div><div style="font-weight:700;margin-bottom:3px">Verification Pending</div><div style="font-size:13px">Your claim is under review. Expected within 48 hours. We'll email you at ${u?u.email:'your email'}.</div></div></div>
+        ${[['Business Registration','CAC Certificate or BN Form','✓ Submitted','var(--g)'],['Identity Verification','Government-issued ID','✓ Submitted','var(--g)'],['Email Verification','Business email confirmed','✓ Verified','var(--g)'],['Human Review','TrustSpace team review','⏳ In Progress','var(--amber)'],['Badge Activation','Verified badge on profile','⬜ Pending','var(--t3)']].map(([t,d,s,c])=>`<div style="display:flex;align-items:flex-start;gap:14px;padding:14px;background:var(--bg2);border-radius:10px;margin-bottom:10px"><div style="width:28px;height:28px;border-radius:50%;background:${c};display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;flex-shrink:0">${s.split(' ')[0]}</div><div><div style="font-size:14px;font-weight:700">${t}</div><div style="font-size:13px;color:var(--t3)">${d}</div><div style="font-size:12px;font-weight:600;color:${c};margin-top:3px">${s}</div></div></div>`).join('')}
+      </div>
+    </div>
+
+    <div id="dp-invite" class="dash-panel">
+      <div class="dash-head"><div><div class="dash-title">Invite Customers to Review</div><div class="dash-sub">Send review invitations via email, SMS or shareable link</div></div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+        <div class="dash-card"><div class="dash-card-title">📧 Email Invitations</div><div class="fg"><label class="fl">Customer Emails</label><textarea class="fta" style="min-height:80px" placeholder="emeka@email.com&#10;aisha@email.com&#10;(one per line)"></textarea></div><div class="fg"><label class="fl">Custom Message (optional)</label><textarea class="fta" style="min-height:70px" placeholder="Hi [Name], we'd love to hear your feedback…"></textarea></div><button class="btn btn-primary" style="width:100%" onclick="toast('Invitations sent! 📧')">Send Email Invitations</button></div>
+        <div>
+          <div class="dash-card" style="margin-bottom:14px"><div class="dash-card-title">🔗 Shareable Review Link</div><div style="background:var(--bg2);border:1px solid var(--bdr);border-radius:8px;padding:12px;font-size:13px;font-family:monospace;word-break:break-all;margin-bottom:12px">https://trustspace.ng/review/your-business</div><div style="display:flex;gap:8px"><button class="btn btn-primary btn-sm" style="flex:1" onclick="toast('Link copied! 🔗')">Copy Link</button><button class="btn btn-ghost btn-sm" onclick="toast('QR code downloading…','📱')">📱 QR Code</button></div></div>
+          <div class="dash-card"><div class="dash-card-title">📊 Invite Stats</div><div style="display:flex;flex-direction:column;gap:10px"><div style="display:flex;justify-content:space-between"><span style="font-size:14px;color:var(--t2)">Invites sent (30d)</span><span style="font-weight:700">84</span></div><div style="display:flex;justify-content:space-between"><span style="font-size:14px;color:var(--t2)">Reviews received</span><span style="font-weight:700;color:var(--g)">31</span></div><div style="display:flex;justify-content:space-between"><span style="font-size:14px;color:var(--t2)">Conversion rate</span><span style="font-weight:700">36.9%</span></div></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="dp-widget" class="dash-panel">
+      <div class="dash-head"><div><div class="dash-title">Review Widget</div><div class="dash-sub">Embed your TrustSpace rating on your website</div></div></div>
+      <div class="dash-card" style="margin-bottom:16px"><div class="dash-card-title">Widget Preview</div><div style="border:1px solid var(--bdr);border-radius:12px;padding:20px;display:inline-flex;align-items:center;gap:14px;background:var(--bg2)"><div style="width:40px;height:40px;background:var(--g);clip-path:polygon(50% 0%,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)"></div><div><div style="font-size:11px;color:var(--t3);font-weight:600;text-transform:uppercase;letter-spacing:.5px">TrustSpace</div><div style="display:flex;align-items:center;gap:6px;margin:3px 0">${starsHTML(4.3,14)}<span style="font-weight:800;font-size:16px">4.3</span></div><div style="font-size:12px;color:var(--t3)">Based on 1,248 reviews</div></div></div></div>
+      <div class="dash-card"><div class="dash-card-title">Embed Code</div><div style="background:var(--navy);border-radius:10px;padding:16px;font-family:monospace;font-size:13px;color:#a8e6cf;line-height:1.7;overflow-x:auto">&lt;!-- TrustSpace Widget --&gt;<br>&lt;script src="https://trustspace.ng/widget.js"<br>&nbsp;&nbsp;data-biz-id="your-business-id"<br>&nbsp;&nbsp;data-theme="light"&gt;<br>&lt;/script&gt;</div><div style="display:flex;gap:10px;margin-top:13px"><button class="btn btn-primary btn-sm" onclick="toast('Code copied! 🔧')">Copy Code</button><button class="btn btn-ghost btn-sm" onclick="toast('Docs opening…','📖')">View Docs</button></div></div>
+    </div>
+
+    <div id="dp-account" class="dash-panel">
+      <div class="dash-head"><div><div class="dash-title">Account Settings</div><div class="dash-sub">Manage your business account preferences</div></div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:800px">
+        <div class="dash-card"><div class="s-section-title">Contact Information</div><div class="fg"><label class="fl">Name</label><input class="fi" value="${u?u.name:''}"></div><div class="fg"><label class="fl">Email</label><input class="fi" value="${u?u.email:''}" readonly style="background:var(--bg2);color:var(--t3)"></div><div class="fg"><label class="fl">Phone</label><input class="fi" placeholder="+234 800 000 0000"></div><button class="btn btn-primary" onclick="toast('Settings saved ✓')">Save Changes</button></div>
+        <div class="dash-card"><div class="s-section-title">Notifications</div>${[['New Reviews','Every new review',true],['Reply Mentions','Mentions of your business',true],['Weekly Report','Weekly performance digest',true],['Review Milestones','100, 500, 1000+ review alerts',false]].map(([t,d,c])=>`<div style="display:flex;justify-content:space-between;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--bdr)"><div><div style="font-weight:600;font-size:13px">${t}</div><div style="font-size:12px;color:var(--t3);margin-top:1px">${d}</div></div><label style="cursor:pointer;flex-shrink:0;margin-left:12px"><input type="checkbox"${c?' checked':''} style="accent-color:var(--g)" onchange="toast('Saved','🔔')"></label></div>`).join('')}</div>
+      </div>
+      <div class="dash-card" style="border-color:#fecaca;max-width:500px;margin-top:16px"><div class="s-section-title" style="color:var(--red)">Danger Zone</div><p style="font-size:14px;color:var(--t2);margin-bottom:14px">Permanently delete your business account and all data.</p><button class="btn btn-danger btn-sm" onclick="toast('Deletion requires email confirmation','⚠️')">Delete Business Account</button></div>
+    </div>`;
+  setTimeout(renderChart,50);
+}
+
+function renderChart(){
+  const max=Math.max(...CHART_DATA);
+  const c=document.getElementById('main-chart');const l=document.getElementById('main-chart-lbl');
+  if(c)c.innerHTML=CHART_DATA.map((v,i)=>`<div class="mc-bar" style="height:${Math.round(v/max*100)}%" data-tip="${MONTHS[i]}: ${v} reviews"></div>`).join('');
+  if(l)l.innerHTML=MONTHS.map(m=>`<div class="mc-label">${m}</div>`).join('');
+  const ac=document.getElementById('analytics-chart');const al=document.getElementById('analytics-lbl');
+  if(ac){const ad=[38,52,61,55,79,85,68,93,108,122,138,155];const am=Math.max(...ad);ac.innerHTML=ad.map((v,i)=>`<div class="mc-bar" style="height:${Math.round(v/am*100)}%" data-tip="${MONTHS[i]}: ${v}"></div>`).join('')}
+  if(al)al.innerHTML=MONTHS.map(m=>`<div class="mc-label">${m}</div>`).join('');
+}
+
+function showDash(btn,id){
+  document.querySelectorAll('.sb-item').forEach(i=>i.classList.remove('active'));
+  if(btn)btn.classList.add('active');
+  document.querySelectorAll('.dash-panel').forEach(p=>{p.classList.remove('active');p.classList.toggle('active',p.id==='dp-'+id)});
+  setTimeout(renderChart,50);
+  const b=document.getElementById('unread-badge');if(b&&id==='reviews')b.style.display='none';
+}
+function showDashById(id){showDash(null,id)}
+function tglReplyBox(id,btn){const box=document.getElementById(id);if(!box)return;const open=box.classList.contains('open');box.classList.toggle('open',!open);if(btn)btn.textContent=open?'💬 Reply Publicly':'Cancel Reply'}
+function submitReply(boxId,authorName){const box=document.getElementById(boxId);if(!box)return;const ta=box.querySelector('textarea');if(!ta||!ta.value.trim()){toast('Please write a reply first','⚠️');return}box.innerHTML=`<div class="biz-reply"><div class="biz-reply-hd">✓ Your reply posted</div>${ta.value}</div>`;toast(`Reply sent to ${authorName} ✓`)}
+
+/* ══════════════ ADMIN ══════════════ */
+function renderAdmin(){
+  if(!isAdmin()){nav('home');toast('Access denied','🔒');return}
+  let claims=[];try{claims=JSON.parse(localStorage.getItem('ts_claims')||'[]')}catch(e){}
+  let users=[];try{users=JSON.parse(localStorage.getItem('ts_users')||'[]')}catch(e){}
+  let revs=[];try{revs=JSON.parse(localStorage.getItem('ts_revs')||'[]')}catch(e){}
+  document.getElementById('admin-content').innerHTML=`
+    <div class="admin-page">
+      <div class="admin-header"><div><div class="admin-title">🔑 TrustSpace Admin Panel</div><div class="admin-sub">Logged in as ${S.user?.email} · Full administrative access</div></div><button class="btn btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.3)" onclick="nav('home')">← Back to Site</button></div>
+      <div class="stats-grid" style="margin-bottom:20px">
+        <div class="stat-card green"><div class="stat-lbl">Registered Users</div><div class="stat-val">${users.length+8}</div><div class="stat-chg up">↑ 3 today</div></div>
+        <div class="stat-card amber"><div class="stat-lbl">Pending Claims</div><div class="stat-val">${claims.filter(c=>c.status==='pending').length+2}</div><div class="stat-chg">Awaiting review</div></div>
+        <div class="stat-card blue"><div class="stat-lbl">Total Reviews</div><div class="stat-val">${revs.length+7}</div><div class="stat-chg up">↑ 12 today</div></div>
+        <div class="stat-card purple"><div class="stat-lbl">Flagged Reviews</div><div class="stat-val">3</div><div class="stat-chg">Needs review</div></div>
+      </div>
+      <div class="admin-tabs">
+        <div class="atab active" onclick="swAdminTab(this,'at-claims')">Profile Claims (${claims.length+2})</div>
+        <div class="atab" onclick="swAdminTab(this,'at-users')">Users (${users.length+8})</div>
+        <div class="atab" onclick="swAdminTab(this,'at-reviews')">Reviews (${revs.length+7})</div>
+        <div class="atab" onclick="swAdminTab(this,'at-flagged')">Flagged (3)</div>
+      </div>
+      <div id="at-claims" class="admin-panel">
+        <table class="admin-table">
+          <thead><tr><th>Business</th><th>Claimant</th><th>Role</th><th>Submitted</th><th>ID Type</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody>
+            ${[{biz:'Konga',claimant:'Adewale Okonkwo',role:'CEO / MD',date:'2h ago',idType:"Driver's Licence",status:'pending'},{biz:'Bolt Nigeria',claimant:'Fatima Abdullahi',role:'Marketing Manager',date:'1d ago',idType:'NIN',status:'pending'},...claims.map(c=>({biz:BIZ.find(b=>b.id===c.bizId)?.name||'Unknown',claimant:c.email||c.submittedBy||'Unknown',role:c.role||'Owner',date:c.submittedAt?timeAgo(c.submittedAt):'Recently',idType:c.idType||'NIN',status:c.status}))].map((c,i)=>`
+              <tr><td><strong>${c.biz}</strong></td><td>${c.claimant}</td><td>${c.role}</td><td>${c.date}</td><td>${c.idType}</td><td><span class="status-badge status-${c.status}">${c.status}</span></td>
+              <td><div style="display:flex;gap:8px"><button class="approve-btn" onclick="adminAction('${c.biz}','approve',this)">Approve</button><button class="reject-btn" onclick="adminAction('${c.biz}','reject',this)">Reject</button></div></td></tr>
+              <tr><td colspan="7"><div class="claim-detail-inner" id="cd-${i}"><div style="display:grid;grid-template-columns:1fr 1fr;gap:16px"><div><div style="font-size:13px;font-weight:700;margin-bottom:10px;color:var(--t3)">CLAIM DETAILS</div>${[['Business',c.biz],['Claimant',c.claimant],['Role',c.role],['ID Type',c.idType]].map(([l,v])=>`<div style="display:flex;gap:10px;margin-bottom:6px"><span style="font-size:13px;color:var(--t3);min-width:90px">${l}:</span><span style="font-size:13px;font-weight:600">${v}</span></div>`).join('')}</div><div><div style="font-size:13px;font-weight:700;margin-bottom:10px;color:var(--t3)">SUBMITTED DOCUMENTS</div><div style="display:flex;gap:10px"><div style="width:120px;height:80px;border-radius:8px;background:var(--bg3);border:1px solid var(--bdr);display:flex;align-items:center;justify-content:center;font-size:28px">🪪</div><div style="width:120px;height:80px;border-radius:8px;background:var(--bg3);border:1px solid var(--bdr);display:flex;align-items:center;justify-content:center;font-size:28px">📄</div></div><div style="font-size:12px;color:var(--t3);margin-top:8px">ID documents submitted · Click to enlarge</div></div></div></div></td></tr>`).join('')}
+          </tbody>
+        </table>
+      </div>
+      <div id="at-users" class="admin-panel" style="display:none">
+        <table class="admin-table"><thead><tr><th>Name</th><th>Email</th><th>Type</th><th>State</th><th>Joined</th><th>Reviews</th><th>Status</th></tr></thead>
+        <tbody>${[...users,...[{name:'Emeka Okafor',email:'emeka@example.com',accountType:'consumer',state:'Lagos',joinedAt:new Date(Date.now()-86400000).toISOString(),reviewCount:4},{name:'Paystack Ltd',email:'hello@paystack.com',accountType:'business',state:'Lagos',joinedAt:new Date(Date.now()-7776000000).toISOString(),reviewCount:0}]].map(u=>`<tr><td><strong>${u.name}</strong></td><td>${u.email}</td><td><span class="status-badge ${u.accountType==='business'?'status-active':'status-verified'}">${u.accountType}</span></td><td>${u.state}</td><td>${timeAgo(u.joinedAt||new Date().toISOString())}</td><td>${u.reviewCount||0}</td><td><span class="status-badge status-verified">Active</span></td></tr>`).join('')}</tbody></table>
+      </div>
+      <div id="at-reviews" class="admin-panel" style="display:none">
+        <table class="admin-table"><thead><tr><th>Business</th><th>Author</th><th>Rating</th><th>Title</th><th>Date</th><th>Verified</th><th>Actions</th></tr></thead>
+        <tbody>${[...BASE_REVS,...revs].map(r=>`<tr><td><strong>${r.businessName}</strong></td><td>${r.authorName}</td><td>${starRow(r.rating,11)}</td><td style="max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${r.title}</td><td>${timeAgo(r.createdAt)}</td><td>${r.verified?'<span class="status-badge status-verified">✓ Verified</span>':'<span class="status-badge status-pending">Unverified</span>'}</td><td><button class="btn btn-ghost btn-sm" onclick="toast('Review removed','🗑️')">Remove</button></td></tr>`).join('')}</tbody></table>
+      </div>
+      <div id="at-flagged" class="admin-panel" style="display:none"><div style="text-align:center;padding:40px;color:var(--t3)"><div style="font-size:48px;margin-bottom:14px">🚩</div><div style="font-size:18px;font-weight:700;color:var(--t);margin-bottom:8px">3 Flagged Reviews</div><p>These reviews have been flagged by business owners as potentially fake or violating guidelines.</p><button class="btn btn-primary" style="margin-top:16px" onclick="toast('Opening moderation queue…','🔍')">Open Moderation Queue</button></div></div>
+    </div>`;
+}
+
+function swAdminTab(btn,id){
+  document.querySelectorAll('.atab').forEach(t=>t.classList.remove('active'));btn.classList.add('active');
+  document.querySelectorAll('.admin-panel').forEach(p=>p.style.display='none');
+  const el=document.getElementById(id);if(el)el.style.display='block';
+}
+function adminAction(biz,action,btn){
+  if(action==='approve'){btn.textContent='✓ Approved';btn.style.background='var(--g)';btn.disabled=true;btn.nextElementSibling.style.display='none';toast(`${biz} profile approved! ✓`)}
+  else{btn.textContent='✗ Rejected';btn.disabled=true;btn.previousElementSibling.style.display='none';toast(`${biz} claim rejected`,'❌')}
+}
+
+/* ══════════════ SETTINGS ══════════════ */
+function renderSettings(){
+  const u=S.user;if(!u){openAuth('login');nav('home');return}
+  document.getElementById('settings-content').innerHTML=`
+    <div class="settings-wrap">
+      <div class="pg-title">Settings</div><div class="pg-sub">Manage your TrustSpace account</div>
+      <div class="s-section"><div class="s-section-title">Personal Information</div>
+        <div class="form-row"><div class="fg"><label class="fl">First Name</label><input class="fi" id="st-first" value="${u.name.split(' ')[0]}"></div><div class="fg"><label class="fl">Last Name</label><input class="fi" id="st-last" value="${u.name.split(' ').slice(1).join(' ')}"></div></div>
+        <div class="fg"><label class="fl">Email</label><input class="fi" value="${u.email}" readonly style="background:var(--bg2);color:var(--t3)"></div>
+        <div class="fg"><label class="fl">State</label><select class="fse" id="st-state">${['Lagos','Abuja (FCT)','Rivers','Kano','Oyo','Anambra','Delta','Enugu','Kaduna','Ondo'].map(x=>`<option${x===u.state?' selected':''}>${x}</option>`).join('')}</select></div>
+        <button class="btn btn-primary" onclick="saveSt()">Save Changes</button>
+      </div>
+      <div class="s-section"><div class="s-section-title">Change Password</div>
+        <div class="fg"><label class="fl">Current Password</label><input class="fi" type="password" placeholder="••••••••"></div>
+        <div class="fg"><label class="fl">New Password</label><input class="fi" type="password" placeholder="Min 8 characters"></div>
+        <div class="fg"><label class="fl">Confirm Password</label><input class="fi" type="password" placeholder="Confirm new password"></div>
+        <button class="btn btn-primary" onclick="toast('Password updated ✓')">Update Password</button>
+      </div>
+      <div class="s-section"><div class="s-section-title">Notifications</div>
+        ${[['Review replies','When someone replies to your review',true],['Business updates','Updates from businesses you follow',true],['Weekly digest','Weekly top reviews summary',false],['Product announcements','New TrustSpace features',true]].map(([t,d,c])=>`<div style="display:flex;justify-content:space-between;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--bdr)"><div><div style="font-weight:600;font-size:14px">${t}</div><div style="font-size:13px;color:var(--t3);margin-top:2px">${d}</div></div><label style="cursor:pointer;flex-shrink:0;margin-left:16px"><input type="checkbox"${c?' checked':''} style="accent-color:var(--g);width:16px;height:16px" onchange="toast('Saved','🔔')"></label></div>`).join('')}
+      </div>
+      <div class="s-section danger-sec"><div class="s-section-title" style="color:var(--red)">Danger Zone</div><p style="font-size:14px;color:var(--t2);margin-bottom:14px">Permanently delete your account and all data. This cannot be undone.</p><button class="btn btn-danger btn-sm" onclick="toast('Deletion requires email confirmation','⚠️')">Delete Account</button></div>
+    </div>`;
+}
+function saveSt(){if(!S.user)return;const f=document.getElementById('st-first')?.value||'';const l=document.getElementById('st-last')?.value||'';S.user.name=[f,l].filter(Boolean).join(' ')||S.user.name;S.user.state=document.getElementById('st-state')?.value||S.user.state;saveSess(S.user,S.token);updateNav();toast('Settings saved ✓')}
+
+/* ══════════════ CATS + FAQ ══════════════ */
+function renderAllCats(){renderCatGrid('all-cats',CATS)}
+function renderFaq(){
+  const el=document.getElementById('biz-faq');if(!el)return;
+  el.innerHTML=FAQS.map((f,i)=>`<div class="faq-item"><div class="faq-q" onclick="tglFaq(${i})">${f.q}<span class="faq-icon" id="fi-${i}">+</span></div><div class="faq-a" id="fa-${i}">${f.a}</div></div>`).join('');
+}
+function tglFaq(i){const a=document.getElementById(`fa-${i}`),ic=document.getElementById(`fi-${i}`);const open=a.style.display==='block';a.style.display=open?'none':'block';ic.textContent=open?'+':'−';ic.style.color=open?'var(--t3)':'var(--g)'}
+
+/* ══════════════ INIT ══════════════ */
+document.addEventListener('DOMContentLoaded',()=>{
+  loadSess();updateNav();
+  renderHome();renderAllCats();renderFaq();
+  // Step dots
+  const d=document.getElementById('wr-dots');
+  if(d)d.innerHTML=STEPS.map((_,i)=>`<div class="step-dot${i===0?' active':''}"></div>`).join('');
+  // Drag-drop upload
+  const uz=document.getElementById('upload-zone');
+  if(uz){
+    uz.addEventListener('dragover',e=>{e.preventDefault();uz.classList.add('drag-over')});
+    uz.addEventListener('dragleave',()=>uz.classList.remove('drag-over'));
+    uz.addEventListener('drop',e=>{e.preventDefault();uz.classList.remove('drag-over');handleFiles(e.dataTransfer.files)});
+  }
+  document.addEventListener('click',e=>{if(!e.target.closest('.av-wrap'))closeDD()});
+});
+</script>
+</body>
+</html>
